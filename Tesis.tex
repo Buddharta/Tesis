@@ -97,6 +97,9 @@
 \newcommand{\hsheaf}{\ensuremath{\mathcal H }}
 \newcommand{\He}{\ensuremath{\mathscr{ H }}}
 
+\newcommand{\Sing}{\ensuremath{\mathrm{ Sing }}}
+\newcommand{\Vol}{\ensuremath{\mathrm{ Vol }}}
+
 \newcommand{\hc}{\ensuremath{\widehat{\mathbb C} }}
 \newcommand{\pslz}{\ensuremath{PSL(2,\mathbb Z) }}
 \newcommand{\pslr}{\ensuremath{PSL(2,\mathbb R) }}
@@ -191,9 +194,15 @@
   \fancyfoot[C]{\thepage}
   \noindent The purpose of this work is to show how the study of analytic aspects of the leaves of holomorphic foliations shows the analogies between the foliations and holomorphic maps, as a side effect, this thesis \emph{should} provide its author the title of doctor in mathematics.
 
-  This work is the result of the research conducted during the course of my doctoral studies, both as a doctoral student and PhD candidate later, the main idea behind that I've worked on and developed durring this period is; analytic varieties, foliations and holomorphic functions are the same type of objects but of different kind. By being the same type of object I mean that they share a core of proposition that are true for all of them if they are enunciated properly. In this sense one can think of holomorphic foliations and analytic subsets on certain complex manifolds as the geometric version of the classical theory of holomophic/meromorphic functions.
+  This work is the result of the research conducted during the course of my doctoral studies, both as a doctoral student and PhD candidate later. The results presented in chapters \ref{Bishop-foliations} and \ref{Singular-foliations} are the product of joint research conducted in close collaboration with my advisor, Santiago Alberto Verjovsky Solá, and are presented in a more consice manner in the articles
 
-  Together with my thesis advisor Dr.Santiago Alberto Verjovsky Solá, we studied holomorphic foliations $\mathfrak{F}$ whose leaves satisfy certain geometric properties that ensure a certain regularity in the structure of the leaf space of the foliation. We refer to regularity in the sense that normally the leaf space is topologically complex (non-Hausdorff), making it necessary to restrict the type of dynamics on the leaves of the foliation to guarantee some topological regularity in the leaf space. An example of these properties is the case of foliations whose leaves have \emph{uniformly bounded} volumes in compact K\"ahler manifolds $(M,h)$.
+[Authors], "[Paper Title]", [Journal / arXiv:XXXX.XXXXX / preprint / submitted for publication], [Year].
+
+They are included in this dissertation with full permission and form an integral part of the author's doctoral research.
+
+  The main idea behind that I've worked on and developed durring this period is and presented in this work is; analytic varieties, foliations and holomorphic functions are the same type of objects but of different kind. By being the same type of object I mean that they share a core of proposition that are true for all of them if they are enunciated properly. In this sense one can think of holomorphic foliations and analytic subsets on certain complex manifolds as the geometric version of the classical theory of holomophic/meromorphic functions.
+
+  Together with my thesis advisor we studied holomorphic foliations $\mathfrak{F}$ whose leaves satisfy certain geometric properties that ensure a certain regularity in the structure of the leaf space of the foliation. We refer to regularity in the sense that normally the leaf space is topologically complex (non-Hausdorff), making it necessary to restrict the type of dynamics on the leaves of the foliation to guarantee some topological regularity in the leaf space. An example of these properties is the case of foliations whose leaves have \emph{uniformly bounded} volumes in compact K\"ahler manifolds $(M,h)$.
 
   The historical basis for studying foliations with bounded volume has roots in the works by mathematicians such as Epstein, Edwards, Millet, Reeb, Sullivan, Haefliger, J.C. Alexander, and Dr. Verjovsky himself, among others; see \cite{EMS}, \cite{V-A}, \cite{E-V}, \cite{Epstein1}, \cite{Epstein2}. However, the research we have proposed so far is supported by the previous work of J.C. Alexander and Dr. Verjovsky \cite{A-V}, which in turn is based on works by Errett Bishop \cite{Bishop} on extensions and Hausdorff limits of sequences of analytic varieties and follows the spirit of the presentation of Bishop's results found in the book ``Volumes, Limits, and Extensions of Analytic Varieties'' by Gabriel Stolzenberg \cite{Stolzenberg}.
 
@@ -375,7 +384,7 @@
   Let $M$ be a K\"ahler manifold with K\"ahler form $\omega_M$ and let $f:N\rightarrow M$ be a closed and oriented immersion
   of an oriented real manifold of real dimension $2k$. Let $\omega=f^*\,\omega_m$, then
   \begin{equation}
-              \int_{N} \frac{\omega^k}{k!}\leq \int_N d\textrm{Vol}_N\hspace{0.3cm}\text{where }d\textrm{Vol}_N\text{ is the volume form of N,}
+              \int_{N} \frac{\omega^k}{k!}\leq \int_N d\mathrm{Vol}g_N\hspace{0.3cm}\text{where }d\textrm{Vol}_N\text{ is the volume form of N,}
   \end{equation}
   and the equality holds if and only if $N$ is a complex submanifold of $M$.
   \end{theorem}
@@ -386,19 +395,19 @@
             \mathrm{Vol}_{2k}(N)\leq \mathrm{Vol}_{2k}(X).
           \]
   \end{theorem}
-  Given $(M,g)$ a oriented Riemannian manifold of dimension $n$, then $M$ has a natural volume form $\textrm{Vol}_{n}$. In local coordinates, is expressed as
+  Given $(M,g)$ a oriented Riemannian manifold of dimension $n$, then $M$ has a natural volume form $\mathrm{Vol}g_{n}$. In local coordinates, is expressed as
   \[
-  \textrm{Vol}_{n}=\sqrt{|g|}dx_{1}\wedge\dots\wedge dx_{n}.
+  \mathrm{Vol}g_{n}=\sqrt{|g|}dx_{1}\wedge\dots\wedge dx_{n}.
   \]
-  Let $\omega=-Im\langle\cdot,\cdot\rangle$ be the standard 2-form of the standard Euclidean K\"ahler metric in $\con$ and let $M$ be a complex submanifold of $\con$ by Wirtinger's inequality, if $\textrm{Vol}_{2k}(M)$ is the volume of $M$ given by the Riemannian structure as before, $g=Re\langle\cdot,\cdot\rangle\vert_{M}$, then
+  Let $\omega=-Im\langle\cdot,\cdot\rangle$ be the standard 2-form of the standard Euclidean K\"ahler metric in $\con$ and let $M$ be a complex submanifold of $\con$ by Wirtinger's inequality, if $\mathrm{Vol}g_{2k}(M)$ is the volume of $M$ given by the Riemannian structure as before, $g=Re\langle\cdot,\cdot\rangle\vert_{M}$, then
   \begin{equation}
-          \textrm{Vol}_{2k}(M)= \frac{1}{k!}\int_M \omega^k.
+          \mathrm{Vol}g_{2k}(M)= \frac{1}{k!}\int_M \omega^k.
   \end{equation}
 
   If $X$ is a purely $k$-dimensional analytic subset of $\con$, then by definition, the singular locus of $X$, $\sig(X)$ is an analytic subset of lesser dimension than $X$, therefore $M=X\setminus\sig(X)$ is a $k$ dimensional complex manifold and the volume of $\sig(X)$ is negligible, i.e.
   \[
-      \textrm{Vol}_{2k}(X)= \frac{1}{k!}\int_{X} \omega^k= \frac{1}{k!}\int_{X\setminus\sig(X)} \omega^k=
-      \textrm{Vol}_{2k}(X\setminus\sig(X)).
+      \mathrm{Vol}g_{2k}(X)= \frac{1}{k!}\int_{X} \omega^k= \frac{1}{k!}\int_{X\setminus\sig(X)} \omega^k=
+      \mathrm{Vol}g_{2k}(X\setminus\sig(X)).
   \]
 
 
@@ -409,13 +418,13 @@
   \begin{definition}[Calibrated manifolds] A \textbf{calibrated $n$-manifold} is a Riemannian manifold $(M, g)$ of dimension $n$ equipped with a differential $p$-form $\varphi\,$  ($0 \leq {p} \leq{n}$) with the following properties
   \begin{enumerate}
   \item $\varphi$ is closed, meaning $d\varphi = 0$, where $d$ is the exterior derivative.
-  \item For any $x \in M$ and any oriented $p$-dimensional subspace $\xi$ of $T_{x}M$, $\varphi|_{\xi} = \lambda \textrm{Vol}_{\xi}$ with $\lambda\leq 1$.
+  \item For any $x \in M$ and any oriented $p$-dimensional subspace $\xi$ of $T_{x}M$, $\varphi|_{\xi} = \lambda \mathrm{Vol}g_{\xi}$ with $\lambda\leq 1$.
   \end{enumerate}
-  When referring to Riemannian manifolds, $\textrm{Vol}_{\xi}$ denotes the volume form of  $\xi$ with respect to the Riemannian metric $g$. The $p$-form its called a $p$-\emph{calibration}.
+  When referring to Riemannian manifolds, $\mathrm{Vol}g_{\xi}$ denotes the volume form of  $\xi$ with respect to the Riemannian metric $g$. The $p$-form its called a $p$-\emph{calibration}.
   \end{definition}
-  For $x\in M$, set $G_{x}(\varphi) = \{ \xi \subset T_{x}M\,\vert\,  \varphi|_{\xi} = \textrm{Vol}_{\xi} \}$. In order for the theory to be nontrivial, we need $G_x(\varphi)$ to be nonempty. Let $G(\varphi)$ denote the union of all $G_x(\varphi)$ with $x\in M$.
+  For $x\in M$, set $G_{x}(\varphi) = \{ \xi \subset T_{x}M\,\vert\,  \varphi|_{\xi} = \mathrm{Vol}g_{\xi} \}$. In order for the theory to be nontrivial, we need $G_x(\varphi)$ to be nonempty. Let $G(\varphi)$ denote the union of all $G_x(\varphi)$ with $x\in M$.
   \begin{definition}[Calibrated submanifold]
-  A $p$-dimensional calibrated submanifold of a manifold $M$ with calibration $\varphi$ is an oriented submanifold $\sig$ such that the calibration restricted to the tangent bundle of $\Sigma$, equals the induced volume form of the submanifold $\varphi|_{T\Sigma}=\textrm{Vol}_{\Sigma}$. Equivalently $T\Sigma\subset G(\varphi)$
+  A $p$-dimensional calibrated submanifold of a manifold $M$ with calibration $\varphi$ is an oriented submanifold $\sig$ such that the calibration restricted to the tangent bundle of $\Sigma$, equals the induced volume form of the submanifold $\varphi|_{T\Sigma}=\mathrm{Vol}g_{\Sigma}$. Equivalently $T\Sigma\subset G(\varphi)$
   \end{definition}
   For calibrated manifolds and submanifolds the volume-minimizing property of submanifolds in the same homological class is proven by the following one line argument
   \begin{equation}\label{oneline}
@@ -456,7 +465,7 @@
           $k\in\zah^{+}$, then the volume of $S$ as a submanifold is related to
           its Hausdorff measure by the formula
           \[
-          \textrm{Vol}_{k}(M)=\alpha_{k}\mathcal{H}^k(S),\hspace*{0.3cm}\alpha_k= \frac{\pi^k}{\Gamma(k/2+1)},
+          \mathrm{Vol}g_{k}(M)=\alpha_{k}\mathcal{H}^k(S),\hspace*{0.3cm}\alpha_k= \frac{\pi^k}{\Gamma(k/2+1)},
           \]
   \noindent where $\Gamma(z)$ is the Euler's gamma function.
   \end{enumerate}
@@ -522,30 +531,27 @@
     \]
     The restiction of \(f|_{U\cap L}\) is harmonic $\nabla^2f(w)=0$. Equivalently for complex manifols, a real valued function \hbox{$f:M\to\re$} is pluriharmonic if $dd^{c}f=0$. See \cite{Gunning-Rossi}[pp. 271].
 
-  \section{Holomorphic Foliations}
-
-  \begin{definition}{Foliation}
-  A foliation $\mathfrak{F}$ on a manifold $M$ of real dimension $n$, can be defined in a numerous of distict and interesting ways, depending on the application needed a foliation will be understood as
-  \begin{itemize}
-    \item A decomposition of $M$ into disjoint connected submanifolds called \emph{leaves},
-          \[
-            M=\bigcup_{\alpha}\mathcal{L_{\alpha}},
-          \]
-          \noindent such that for every point $p\in M$ there exists an open set and a ($\mathcal{C}^{k}$, differential, analytic or holomorphic) function $(U,\phi)$, with $\phi\rightarrow\re^{m}$, such that every $\mathcal{L}_{\alpha}\cap U$ is a level set of $\phi$.
-    \item A \emph{foliated chart} $\{(U_{i},\varphi_{i})\}$ such that $\{U_{i}\}$ is a covering of $M$ and $\varphi_{i}:U_{i}\rightarrow\re^{n}$ is a ($\mathcal{C}^{k}$, differential, analytic or holomorphic) chart such that
-          \[
-            \varphi_{i}(U_{i})=W_{i}\times\re^{m},\text{ with }W_{i}\subset\re^{n-m}.
-          \]
-        \item An \emph{involutive} distribution of the tangent bundle $TM$, i.e. A $\mathcal{C}^{\infty}(M)$-module $\mathfrak{F}\subset\mathcal{T}M$ closed under the lie bracket
+  \section{Holomorphic Foliations}\label{foliations}
+  A foliation $\mathfrak{F}$ on a manifold $M$ of real dimension $n$, can be defined in a numerous of distict and interesting ways, depending on the application needed
+  \begin{definition}[Foliation]
+  A foliation on a manifold $M$ is involutive distribution of the tangent bundle $TM$, i.e. A $\mathcal{C}^{\infty}(M)$-module $\mathfrak{F}\subset\mathcal{T}M$ closed under the lie bracket
           \[
             [X,Y]\in\mathfrak{F}\text{ for any } \{X,Y\}\subset\mathfrak{F}
           \]
-    \item The dual poin of view from the previous viewpoint will also be adopted, i.e. a foliation $\mathfrak{F}$ is a set of $k$-forms that nulls on an involutive disribution.
-  \end{itemize}
-
-  If all the leaves are of the same dimension, then the foliation is said to be \emph{regular}, note that a foliated chart determines the dimension of the leaves. This is equivalent to all the spaces generated by the pointwise evaluations of $\mathfrak{F}$ being of the same dimension.
   \end{definition}
-
+  Geometrically, the tangent submanifolds of a foliation defines a decomposition of $M$ into disjoint connected submanifolds called \emph{leaves},
+          \[
+            M=\bigcup_{\alpha\in\Lambda}\mathcal{L_{\alpha}},
+          \]
+  If all the leaves are of the same dimension, then the foliation is said to be \emph{regular}, note that a foliated chart determines the dimension of the leaves. This is equivalent to all the spaces generated by the pointwise evaluations of $\mathfrak{F}$ being of the same dimension. The dual poin of view from the previous viewpoint will also be adopted, i.e. a foliation $\mathfrak{F}$ is a set of $k$-forms that nulls on an involutive disribution.
+  \begin{definition}        
+  For foliations on manifolds, a \emph{\bf foliated atlas} is a family of sets $\{(U_{i},\varphi_{i})\}$ such that $\{U_{i}\}$ is a covering of $M$ and $\varphi_{i}:U_{i}\rightarrow\re^{n}$ is a ($\mathcal{C}^{k}$, differential, analytic or holomorphic) chart such that
+          \[
+            \varphi_{i}(U_{i})=W_{i}\times\re^{m},\text{ with }W_{i}\subset\re^{n-m}.
+          \]
+  Such that for every point $p\in M$ there exists an open set and a ($\mathcal{C}^{k}$, differential, analytic or holomorphic) function $(U,\phi)$, with $\phi\rightarrow\re^{m}$, such that every $\mathcal{L}_{\alpha}\cap U$ is a level set of $\phi$.
+  \end{definition}
+  Now for analytic sets/variety $(X,\osheaf_X)$ a (posibly singular) foliation $\fsheaf$ is a coherent subsheaf of the tangent sheaf $T_pX=\osheaf_X/\mathcal{I}^2_{p}$ that is involutive of generic rank $k$ as a lically finitely generated subsheaf and such that $TX/\fsheaf$ is torsion free.
   \begin{definition}
   The \emph{holonomy grupoid} also called the \emph{graph} of a foliation $(M,\mathfrak{F})$ is the set of all curves contained in the leaves of the foliation \textit{modulo homotopy} and will be denoted as
   \[
@@ -562,14 +568,23 @@
   \]
   The prefix on the holonomy groups will be preserved in order to not confuse it with the set of holomorphic functions on a set.
 
+  
+  \chapter{Bishop's theorems and its applications}\label{Bishop-foliations}
+  \pagestyle{fancy}
+  \fancyhf{}
+  \fancyhead[LE]{\rightmark}
+  \fancyhead[RO]{\leftmark}
+  \fancyfoot[C]{\thepage}
+
+  \noindent In this chapter I will discuss some of the most important results that can be proven with Bishop's theorems and at the end is a section about holomorphic foliations in Kähler manifols that will be the introductiuon to the last chapter of this thesis.
 
   \section{Bishop's theorems}
-  \noindent This sections is as its sayd colloquially, the ``meat and potatos'' of this introductory chapter. Here I present three theorems from Errett Albert Bishop. The breadth of subjects Bishop worked on is wide but there was allways a holomorphic and analytic kernel to it, here in particular I show three theorems that give a bridge between complex algebraic/analytic geometry and complex/functional analyis in Bishop's work.
+  \noindent This sections is as its said colloquially, the ``meat and potatos'' of this chapter. Here I present three theorems from Errett Albert Bishop. The breadth of subjects Bishop worked on is wide but there was allways a holomorphic and analytic kernel to it, here in particular I show three theorems that give a bridge between complex algebraic/analytic geometry and complex/functional analyis in Bishop's work.
 
   \subsection{Bishop's sequence theorem}
   \noindent One of the most consecuental theorems of Bishop shows how the stucture of compact analytic sets are stable under Haussdorff convergence. In the following chapters I will show how this resut can be applied to the theory of holomorphic function on the unit ball of $\con$, the theory of holomorphic foliations on Kähler manifolds and the theory of currents on analytic sets to show similar stability properties on each thory respectively
 
-  \begin{theorem}[Sequence theorem] \label{bishop sequence}
+  \begin{theorem}[Sequence theorem] \label{bishop-sequence}
     Let $\lbrace V_n\rbrace$ be a sequence of purely $k$-dimensional subvarieties of a domain $\om\subset\con$ such that $V_n\overset{h}\rightarrow V$, with $V\subset\om$ a closed subset. If
     \[
       \mathrm{Vol}_{2k}(V_n)\leq M \hspace*{0.2cm}\forall n\in\nat,
@@ -621,15 +636,15 @@
   \begin{theorem}[Bishop's volume growth theorem]\label{Bishop1}
           Let $V\subset\con$ be an analytic subvariety of pure complex dimension $k$. If for every $R\in\re^+$
           \[
-            \textrm{Vol}_{2k}(V\cap B_R(0))\leq CR^{2k},
+            \mathrm{Vol}g_{2k}(V\cap B_R(0))\leq CR^{2k},
           \]
           where $B_R(0)$ denotes the ball centered at the origin with radius $R$, $C\in\re^{+}$ is a positive constant
-          and $\textrm{Vol}_{2k}$ is the $2k$-dimensional volume, then $V$ is algebraic.
+          and $\mathrm{Vol}g_{2k}$ is the $2k$-dimensional volume, then $V$ is algebraic.
   \end{theorem}
 
   I will show how this theorem can be used to prove Chow's theorem in a straightfoward manner. With straightfoward I mean within the theory of analytic sets and their structure without referencing Hilbert's basis theorem or quasi coherent sheafs as other proofs of Chow's thorem utilize these kinds of machinery (see \cite{GAGA},\cite{chow-proofs}). A thing to note about this result is that is very similar to a widely known consequence of Liouville's theorem that states that an analytic function $f$ that grows polynomially i.e. if the norm of the function $|f(z)|$ is $\osheaf(|z|^{k})$ for some $k\in\nat$, then the function is a polynomial. This will be a theme throughout this section, the Bishop's theorems shown here offer similies between analytic functions and analytic varieties. Another similarity to note about this result is with Gromov's theorem on groups of polynomial growth although here the similarities are a bit looser. Using the mprevious theorems the proof is
 
-  \begin{proof} Let $\lbrace R_n\rbrace\subset\re^{+}$ be such that $R_n\rightarrow\infty$ and define $V_n$ as the image of $V\cap B_{R_n}(0)$ by the homothety $z\longmapsto z/R_n$ where $B_R(0)$ is the open ball centered at $0$ as ususal, then $\{V_n\}$ is a sequence of analytic sets of the unit ball with $\textrm{Vol}_{2k}(V_n)<C$, and such that
+  \begin{proof} Let $\lbrace R_n\rbrace\subset\re^{+}$ be such that $R_n\rightarrow\infty$ and define $V_n$ as the image of $V\cap B_{R_n}(0)$ by the homothety $z\longmapsto z/R_n$ where $B_R(0)$ is the open ball centered at $0$ as ususal, then $\{V_n\}$ is a sequence of analytic sets of the unit ball with $\mathrm{Vol}g_{2k}(V_n)<C$, and such that
     \[
       0\in\lim_{n\rightarrow\infty} V_n\text{ in the Hausdorff sense}.
     \]
@@ -683,7 +698,7 @@
                                   entire, $k$ a positive integer and $C$ a positive constant, then $f$ is a polynomial.
                                           &
                                       %\vspace*{0.1cm}
-                                  If $\textrm{Vol}_{2k}(X\cap B(R,0))\leq CR^{2k}$ for all $R\in\re^{+}$ with $C$ a positive constant
+                                  If $\mathrm{Vol}g_{2k}(X\cap B(R,0))\leq CR^{2k}$ for all $R\in\re^{+}$ with $C$ a positive constant
                                   and $X$ an analytic subvariety, then $X$ is algebraic.\\
                               \midrule
                                       %\vspace*{0.1cm}
@@ -714,7 +729,7 @@
                               \end{center}
                                           &
                               \begin{center}
-                              \textit{Lelong's normal currents theorem (consequence of Bishop's sequence theorem) see \cite{Lelong}}
+                              \textit{Lelong's normal currents theorem (consequence of Bishop's sequence theorem) see \cite{Lelong1}}
                               \end{center}\\
                               \midrule
                               %\vspace*{0.1cm}
@@ -732,14 +747,6 @@
 
   Moreover, analytic varieties themselves can clearly be thought of as a generalization of holomorphic functions, since each holomorphic function $f:\om\subset\con\rightarrow\co$ has associated to it the analytic variety given by its zero divisor $[Z]=Z(g)$ or as previously mentioned, by its graph $\Gamma_{f}\subset\om\times\co$, the first being an analytic subvariety of dimension $n-1$ and the second being an analytic subvariety of pure dimension $n$. In addition to this, it is widely known that in the classical context of the complex variable, every holomorphic function on a compact holomorphic variety is constant, for example $\cp^n$ is compact, and therefore every global holomorphic function is constant. However, as we know, $\cp^n$ has many analytic subvarieties, as many as sets of algebraically independent homogeneous polynomial functions. Table \ref{Tab} lists a series of versions of classical theorems from complex analysis and their counterparts in the context of analytic varieties.
 
-  \chapter{Applications of Bishop's theorems}
-  \pagestyle{fancy}
-  \fancyhf{}
-  \fancyhead[LE]{\rightmark}
-  \fancyhead[RO]{\leftmark}
-  \fancyfoot[C]{\thepage}
-
-  \noindent In this chapter I will discuss some of the most important results that can be proven with Bishop's theorems and at the end is a section about holomorphic foliations in Kähler manifols that will be the introductiuon to the last chapter of this thesis.
 
   \section{Analytic varieties and Chow's theorem}
 
@@ -774,16 +781,16 @@
               $\pi:\sph^{2k+1}\rightarrow\cp^n$ known as \textbf{Hopf's Fibration}, is a \emph{Riemannian fibration} from the sphere with its canonical metric and the \emph{Fubini-Study metric} on projective space, it fibers
               $\cp^n$ into circles (of length $2\pi$), so by Fubini's theorem;
               \[
-                  \textrm{Vol}_{2k+1}(\textrm{Cone}(X)\cap\sph^{2n+1})= 2\pi\,\textrm{Vol}^{\cp}_{2k}(X):=A,
+                  \mathrm{Vol}g_{2k+1}(\textrm{Cone}(X)\cap\sph^{2n+1})= 2\pi\,\textrm{Vol}^{\cp}_{2k}(X):=A,
               \]
-              \noindent where $\textrm{Vol}^{\cp}$ is the ``projective volume'',
+              \noindent where $\mathrm{Vol}g^{\cp}$ is the ``projective volume'',
               meaning the volume form of the complex projective space given by the Fubini-Study metric.
               Clearly $A$ is finite since $X$ is compact, which means that the volume of the
               intersection $\textrm{Cone}(X)\cap B(R,0)$ grows at most polynomially as
               $R\rightarrow\infty$, since $\textrm{Cone}(X)$ is homothetic-invariant and using
               polar coordinates, we see that
       \[
-      \textrm{Vol}_{2k+2}(\textrm{Cone}(X)\cap B(R,0))= \int_{\textrm{Cone}(X)\cap B(R,0)}dr\wedge\sigma_r,
+      \mathrm{Vol}g_{2k+2}(\textrm{Cone}(X)\cap B(R,0))= \int_{\textrm{Cone}(X)\cap B(R,0)}dr\wedge\sigma_r,
       \]
       \noindent where $\sigma_r$ is the $2k+1$ volume form of
       $S(0,r)\cap{X}$  with
@@ -804,7 +811,7 @@
   %\end{figure
 
   \subsection{Proof of Montel's Theorem via Bishop}
-  We now proceed to prove a generalization of Montel's result of compact subsets of holomorphic functions on the unit disk. We note that there is already another way to prove a version of Montel's result that was proved by Lelong in \cite{Lelong}, although its formulated using the language of integration currents.
+  We now proceed to prove a generalization of Montel's result of compact subsets of holomorphic functions on the unit disk. We note that there is already another way to prove a version of Montel's result that was proved by Lelong in \cite{Lelong1}, although its formulated using the language of integration currents.
 
   \begin{definition}
     A family $F$ of analytic functions on a domain $\Omega\subset\co^{n}$ is \textbf{normal} in $\Omega$ if every sequence of functions $\lbrace{f_n}\rbrace_{n\in\nat}\subseteq{F}$ contains either a subsequence $\lbrace f_{n_k}\rbrace_{k\in\nat}\subset F$  which converges to a limit function $f\not\equiv\infty$,  uniformly on each compact subset of  $\Omega$, or a subsequence  which converges uniformly to $\infty$ on each compact subset.
@@ -827,7 +834,7 @@
   \noindent then $F$ is a normal set.
   \end{theorem}
   We are going to prove this by means of Bishop's results. First, we note that the graph of a holomorphic function $f:B\rightarrow\co$ is an analytic subset of pure dimension $n$ on $B\times\co$ since $\Gamma_{f}=V_B(w-f(z))=\{(z,w):w-f(z)=0), z\in B, w\in\co\}$ (\ref{vanishing-locus}), where $\Gamma_{f}$ denotes the graph of $f$, and $z=(z_1,\dots,z_n)\in\con$.
-  Also if $\{f|_{\Omega}\}$ are bounded for all $f\in F$, then $\textrm{Vol}_{2n}(\Gamma_{f|_{\Omega}})$ have uniformly bounded volume as we shall see.
+  Also if $\{f|_{\Omega}\}$ are bounded for all $f\in F$, then $\mathrm{Vol}g_{2n}(\Gamma_{f|_{\Omega}})$ have uniformly bounded volume as we shall see.
   \begin{proof}
   Let $\epsilon\in(0,1)$ and we take
   $B_{\epsilon}=\overline{B(1-\epsilon,0)}\subset B$, since
@@ -851,15 +858,15 @@
   \noindent therefore, we have the following bound for the partial derivatives of
   all $f\in F$ and $z\in B_{\epsilon}\setminus S_{\epsilon}$,
   \begin{equation}\label{bound derivative}
-          \left|\dfrac{\partial f}{\partial z_j}(z)\right|\leq C \frac{n \textrm{Vol}_{2n-1}(S_{\epsilon})(1-\epsilon)}{(1-(1-\epsilon)^2)^{n+1}}.
+          \left|\dfrac{\partial f}{\partial z_j}(z)\right|\leq C \frac{n \mathrm{Vol}g_{2n-1}(S_{\epsilon})(1-\epsilon)}{(1-(1-\epsilon)^2)^{n+1}}.
   \end{equation}
-  Now, to show that the hypotheses of theorem \ref{bishop sequence} are satisfied, we use
+  Now, to show that the hypotheses of theorem \ref{bishop-sequence} are satisfied, we use
   this constant bound of the derivatives to show that for a sequence of graphs of
   functions $\lbrace f_n\rbrace_{n\in\nat}$, the $2n$ dimensional volumes of
   their graphs are uniformly bounded in $B_{\epsilon}$ by a constant
   $M\in\re^{+}$. This is because the volume of $\Gamma_f$ is given by
   \begin{equation}\label{graph volume}
-          \textrm{Vol}_{2n}(\Gamma_{f})=\int_{B_{\epsilon}}|\lambda(z)|\,dx_1\ldots dx_{n}dy_1\ldots dy_n,
+          \mathrm{Vol}g_{2n}(\Gamma_{f})=\int_{B_{\epsilon}}|\lambda(z)|\,dx_1\ldots dx_{n}dy_1\ldots dy_n,
   \end{equation}
   \noindent where $z_j=x_j+iy_j$ and $\lambda:B_{\epsilon}\rightarrow\re$ is given by the pullback of the
   parametrization function $\varphi(z)=(z,f(z))$
@@ -883,7 +890,7 @@
   $z\in S_{\epsilon}$ there exists a convergent subsequence $\lbrace
   f_{n_k}(z)\rbrace$ and by Cauchy's integral formula $\lbrace f_{n_k}(z)\rbrace$ converges uniformly on $B_{\epsilon}\setminus
   S_{\epsilon}$. This means that $\Gamma_{f_{n_k}}\rightarrow\Gamma_f$ in the Hausdorff metric with
-  $\Gamma_f\subset B_{\epsilon}\times\co$, and by theorem \ref{bishop sequence}
+  $\Gamma_f\subset B_{\epsilon}\times\co$, and by theorem \ref{bishop-sequence}
   we know $\Gamma_f|_{B_{\epsilon}}$ is an analytic subset of pure complex
   dimension $n$. Moreover, it is clearly the graph of a holomorphic function
   \hbox{$f:B_{\epsilon}\setminus S_{\epsilon}\rightarrow\co$} since at each fiber
@@ -910,13 +917,13 @@
     \]
     In this case the boundedness refers to the norm of the aforementioned operators, where we say that a family $F$ of
     purely $k$ dimensional analytic subsets are locally bounded if \hbox{$\{\| t(A)\|\,|\,A\in F\}$}
-    are bounded for every compact set. See \cite{Lelong}
+    are bounded for every compact set. See \cite{Lelong1}
   The following table shows the similarities between the results shown here and others in the classical theory
   of holomorphic functions of one variable.
 
 
   \section{Foliations on Kähler manifolds with all leaves compact}
-  \noindent In this final section, we apply Bishop's sequence theorem (theorem \ref{bishop sequence})
+  \noindent In this final section, we apply Bishop's sequence theorem (theorem \ref{bishop-sequence})
   to prove a version of \cite{EMS}[Theorem 1], for the particular case of compact complex foliations on
   Kähler manifolds with all leaves compact, also we prove that a holomorphic foliation in a compact Kähler manifold with at least \textbf{one} compact leaf with finite holonomy, then all of its leaves are compact.
 
@@ -968,7 +975,7 @@
   \end{equation}
   depends differentiably on $p$ since both the volume form $\omega_p$ and the integrating manifold ${\mathcal{L}\times{\left\{p\right\}}}$ depend differentiably on $p$ (see \cite{Simon}).
 
-  Now lets define the \emph{leaf volume function} $\nu:M\rightarrow\re^{+}$ as $z\mapsto \textrm{Vol}_{2d}(\mathcal{L}_z)$, where as before, $\mathcal{L}_z$ is the leaf through $z$. Now, Epstein, Millet, and Tischler proved in \cite{EMT} that the set of leaves without holonomy (known as generic leaves)
+  Now lets define the \emph{leaf volume function} $\nu:M\rightarrow\re^{+}$ as $z\mapsto \mathrm{Vol}g_{2d}(\mathcal{L}_z)$, where as before, $\mathcal{L}_z$ is the leaf through $z$. Now, Epstein, Millet, and Tischler proved in \cite{EMT} that the set of leaves without holonomy (known as generic leaves)
 
   \begin{equation}\label{generic-leaves}
     H_0=\lbrace x\in M\,|\,\mathcal{L}_x\text{ has trivial holonomy}\rbrace,
@@ -976,10 +983,6 @@
   \noindent is a dense $G_\delta$ set. Moreover, the stability theorem implies that the set of leaves with trivial holonomy is also open by the previously discussed product structure around generic leaves.
 
   We show that $\nu$ is locally constant in the set of generic leaves, let $z\in H_0$ and let $\mathcal{L}_z$ be the leaf containing $z$, since $\mathcal{L}_z$ has zero holonomy, by the generalized Reeb stability theorem, there exists a tubular neighborhood of $\mathcal{L}_z$, say $\Omega$, which is diffeomorphic to a disk bundle over $\mathcal{L}$, with fiber $D$, the open unit disk in $\co^{n-d}$, and such that $\Omega$ is a saturated open subset of $M$. Since every leaf in $\Omega$ is homologous to $\mathcal{L}_z$, by Wirtinger's inequality (Collorary \ref{wirtinger}), all leaves in $\Omega$ have the same volume; therefore $\nu$ is locally constant in $H_0$.
-
-  %%let $\lbrace z_n\rbrace\subset H_0$ be a sequence, without loss of generality, suppose that each $z_i$ is on a different leaf $\mathcal{L}_{z_i}$ of $\mathfrak{F}$ and suppose that $z_n\rightarrow z\in H_0$.
-  %%Since all the leaves are compact it is clear that $\mathcal{L}_{z_{i}}\rightarrow\mathcal{L}$ for the Hausdorff metric, where $\mathcal{L}\subset M$ is a non-empty closed set.
-  %Now,  since $z\in\Omega$ and $z_n\rightarrow z$ there is a large enough positive integer $N$ such that all leaves $\mathcal{L}_{z_k}$ have the same volume for $k>N$. Therefore, by theorem \ref{bishop sequence}, $\mathcal{L}$ is an analytic subset of $\Omega$ of complex dimension $d$ with its volume equal to $\lim_{n\rightarrow\infty} \textrm{Vol}_{2d}(\mathcal{L}_{z_n})$. Now, tangency to $\mathfrak{F}$ is defined locally by the null space of $d$ holomorphic 1-forms, by Hausdorff convergence, this tangency is preserved on the limit, so $\mathcal{L}$ is tangent to $\mathfrak{F}$ and therefore $\mathcal{L}=\mathcal{L}_z$, therefore $\nu$ is constant on $\Omega$.
 
   Now, $\nu$ is not continuous in general but rather lower semicontinuous, but we will prove more than that;
   the volume function $\nu$ is, in fact, \textbf{\emph{discretely}} lower-semicontinuous, meaning that for any
@@ -1003,7 +1006,7 @@
   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
   %% This argument needs work:%%
   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-  Now, $U_j\cap B$ is a saturated open set such that eventually every leaf $\mathcal{L}_{n_k}$ stays in $U_j$, since $x\in U_j$ and $x_{n_k}\to{x}$, therefore, we may assume (maybe by shrinking $U_j$ a little bit) that eventually every leaf will be homologous to each other on $U_j$, and by corollary \ref{wirtinger}, there exist a large enough positive integer $N$ such that all leaves $\mathcal{L}_{n_k}$ have the same volume for $k>N$. Therefore, by theorem \ref{bishop sequence}, $\mathcal{L}$ is an analytic subset of $U_j$ of complex dimension $d$.
+  Now, $U_j\cap B$ is a saturated open set such that eventually every leaf $\mathcal{L}_{n_k}$ stays in $U_j$, since $x\in U_j$ and $x_{n_k}\to{x}$, therefore, we may assume (maybe by shrinking $U_j$ a little bit) that eventually every leaf will be homologous to each other on $U_j$, and by corollary \ref{wirtinger}, there exist a large enough positive integer $N$ such that all leaves $\mathcal{L}_{n_k}$ have the same volume for $k>N$. Therefore, by theorem \ref{bishop-sequence}, $\mathcal{L}$ is an analytic subset of $U_j$ of complex dimension $d$.
   Now, tangency to $\mathfrak{F}$ is defined locally by the null space of $d$ holomorphic 1-forms, by Hausdorff convergence, this tangency is preserved on the limit (being a closed condition), so $\mathcal{L}$ is tangent to $\mathfrak{F}$ and therefore $\mathcal{L}=\mathcal{L}_x$ the leaf through $x$.
   Since $\{x_{n}\}$ was arbitrary and we have showed that every leaf on $B$ has a convergent sequence of leaves near them with bounded volumes in a neighborhood of $B$, therefore $B=\emptyset$.
 
@@ -1060,135 +1063,53 @@ convergent sequence with their corresponding transversal coordinates.
 Its clear that \hbox{$V\cap\mathcal{L}_{k}\rightarrow V\cap\mathcal{L}_{0}$} as closed subsets of $\mathcal{U}\cap V$,
 since $z_k\rightarrow z_0$ and the plaques $W_q\times\{z_k\}$ clearly converge to $W_q\times\{0\}$ by continuity of $\varphi$.
 Therefore, since \(\mathcal{L}_k\) are compact connected, and with finite (linear) holonomy and bounded volume,
-by Bishop's sequence theorem (theorem \ref{bishop sequence}), \(\{\mathcal{L}_k\}\) converges to a closed (compact) pure-dimensional analytic subset of $\mathcal{L}_{0}$ that is tangent to $\mathfrak{F}$ at $z_0$ therefore
+by Bishop's sequence theorem (theorem \ref{bishop-sequence}), \(\{\mathcal{L}_k\}\) converges to a closed (compact) pure-dimensional analytic subset of $\mathcal{L}_{0}$ that is tangent to $\mathfrak{F}$ at $z_0$ therefore
 \hbox{$\mathcal{L}_{k}\rightarrow\mathcal{L}_{0}$} since leaves are connected by definition.
 This means that $\mathcal{L}_{0}$ is compact analytic set with finite holonomy since the volume of the leaves is bounded and nearby leaves cover $\mathcal{L}_{0}$,
 therefore $\mathcal{U}=M$ since its both open and closed and $M$ is connected.
 \end{proof}
-%%
-%%Now, in compact Kähler manifolds, the statents ``there is at least \emph{one} compact leaf with finite homology'' is equivalent to ``\emph{all} leaves are compact and have finite holonomy''. Formally is the following result
-%%
-%%\begin{theorem}\label{compact-leaf}
-%%Let $M$ be a compact connected K\"ahler manifold of dimension $n$ and $\mathfrak{F}$ be a holomorphic foliation of codimension $q<n$ for which there is at least one compact leaf with finite holonomy, then all leaves are compact with finite holonomy an therefore their volumes are uniformly bounded.
-%%\end{theorem}
-%%\begin{proof}
-%%  Let us denote by $\mathcal L$ to the compact leaf of $\mathfrak F$, by generalized Reeb stability there exist a saturated neighborhood $U$ of $\mathcal{L}$ such that $U$ is biholomorphic to a product $\mathcal{L}\times D$ with $D\subset\co^{q}$ an open connected set, and such that every leaf in $U$ is a finitely sheeted covering of $\mathcal{L}$. Now, let us definitionne the following set
-%%\[
-%%    \mathcal{U}:=\{x\in M\,\vert\, \text{ the leaf through $x$ is compact with finite holonomy}\},
-%%\]
-%%clearly by the previous $\mathcal{U}$ is not just a non-empty set but it is also an non-empty open subset of $M$. We show that this set is also closed to finish the proof. Let $\{z_{n}\}\subset U$ be a convergent sequence with limit $z_{n}\rightarrow z_{0}$.
-%%Moreover let $\mathcal{L}_{n}$ be the leaf of the foliation through $z_{n}$ and $\mathcal{L}$ the leaf through $z_{0}$.
-%%To show $z_{0}\in\mathcal{U}$ is enough to show $\mathcal{L}$ is compact, but this is clear since for any foliated chart $V$ around $z_{0}$ there is a subsecuence $(z_{k},\mathcal{L}_{k})$ in the intersection $V\cap\mathcal{U}$.
-%%By hypothesis all leaves $\mathcal{L}_{k}$ are compact with finite holonomy group and therefore have all bounded volume, and by the same arguments previously discussed in the proof of \ref{kahlerEMS} it is clear that $V\cap\mathcal{L}_{k}\rightarrow V\cap\mathcal{L}$.
-%%Therefore by Bishop´s theorem \ref{bishop sequence} $\{\mathcal{L}_{k}\}$ converges to a closed analytic subset that is tangent to the foliation, since $M$ is compact, this means that $\mathcal{L}_{k}\rightarrow\mathcal{L}$ and therefore $\mathcal{L}$ is a closed leaf with finite volume and therfore is compact with finite holonomy group. Therefore $z_{0}\in\mathcal{U}$ and therefore $\mathcal{U}=M$  since it is both open and closed.
-%%\end{proof}
+
+\subsubsection*{Complex-Analytic counter example without bounded volume}
+\noindent It is important to observe first that it is possible to find foliations on compact real analytic and even algebraic manifolds, where all the leaves of the foliation are closed curves (circles) whose lengths are not uniformly bounded. Even if the manifold is compact, Dennis Sullivan (1976), Thurston (1976) and Epstein (1972) among others have shown examples of compact manifolds with compact leaves without bounded volumes. Thurston and Epstein's example are also real analytic, all of the examples have high enough codimension $\geq 2$. Compare with \cite{E-V} and \cite{Epstein2}.
+\begin{example}
+More concretely, Epstein proved in 1972 that in $\re\times\re\times(\re/\zah)$ there exist analytic flows of closed leaves whose lengths grow arbitrarily. He also proved that in the case where the manifold is compact, the length is indeed bounded. The example he gives is the following vector field:
+\begin{equation}
+        V(x,y,z)=
+        \begin{cases}
+            x' = -y(x^{2} + y^{2} - 1)\\
+            y' = x(x^{2} + y^{2} - 1)\\
+            z' = y
+        \end{cases}
+\end{equation}
+\end{example}
+\begin{example}
+The concrete example of Sullivan is the manifold
+    $(\re^{3}\times\re\times\re)/(\Gamma\times\zah\times\zah)=N\times T^{2}$, where
+    \begin{equation}
+      \Gamma=\Big\{
+      \begin{pmatrix}
+        1 & a & b\\
+        0 & 1 & c\\
+        0 & 0 & 1
+      \end{pmatrix}
+      \,\Big\vert\, a,b,c\in\zah
+      \Big\}\, ,\hspace{0.2cm}T^{2}\text{ is the torus, }N\text{ fibers over}T^{2}
+    \end{equation}
+    The foliation in this case is described by the $1$-form $\eta=dz-x\,dy$. Thurston managed to modify this example to make it real analytic.
+\end{example}
+There has been no complex analytic counter example yet, it has to non-Kähler by the theorems so far presented, we tried to find exmples but we were unable to find any. An example by Deligne that mimmics Thurston's have resulted on multivalued foliations (laminations) instead of proper foliations. Moreover in  1977 Holmann (1977) proved that there is no complex analytic example on a compact manifold $M$ whose leaves are given by a holomorphic vector field, more precisely; any cocompact action $M\times\co\to M$ has a discrete set of possible volumes. 
+
+
+
+
 
 \section{Some comments on related unsolved problems}
 \noindent I will finish this chapter with a commentary on some problems that I dedicated some time to solve but was unable to progress significantly; nevertheless, there is some important information related to the work done for this thesis, moreover I show some of the work that has been done in order to solve less general versions of these problems. Throughout this section there are some paragraphs with the word \emph{\bf``Idea''}, these ae the idaeas I had that I couldn't develop further, not every idea here is good or will lead to a new result but at the very least I think these are interesting and will be a future reference for further development.  
 
 It is clear from what has been shown in this thesis that there is an important link between the structure of an analytic space and its volume, in the case of foliations, we can extend this notion to the volumes of its leaves, and Bishop's results provide us with a bridge between geometry and analysis, so we propose to study deeper connections between these two areas using the tools previously exposed as well as other methods from modern complex geometry.
 
-\subsubsection*{Complex-Analytic counter example without bounded volume}
-\noindent It is important to observe first that it is possible to find foliations on compact real analytic and even algebraic manifolds, where all the leaves of the foliation are closed curves (circles) whose lengths are not uniformly bounded, see the example in \cite{E-V} and \cite{Epstein2}. Something important to highlight from this example is that the codimension is large enough to guarantee that the volume (length) is not uniformly bounded and it also happens that the length function of the leaves is not locally bounded. The escence od these foliations is that the are escentially a circles that ``coil'' more and more over another circle. This can be done in a three dimensional sphere for the $\csheaf^{\infty}$ case, Thurston manged to do the \emph{real analytic} case.   
-
- In this paper, we construct a nonsingular holomorphic foliation on a compact, complex, 5-dimensional manifold, whose 
-leaves are elliptic curves and such that for some points the area function is not locally bounded.
-This example is the holomorphic version of a celebrated example by Dennis Sullivan 
-of a smooth foliation by circles on $\sph^5$. Sullivan’s article contains also a modification by Thurston of his construction. Thurston’s example is real analytic and it is an explicit flow on the quotient of $\mathcal{H}_3(\re)\times\re^2$ by the co-compact lattice $\mathcal{H}_3(\zah)\times\zah^2$ where $\mathcal{H}_3(\re)$ and $\mathcal{H}_3(\zah)$ are the real and integer 3-dimensional Heisenberg groups, respectively. The  leaves of both foliations are not the leaves of a smooth and real-analytic action, 
-respectively,  of the circle $\sph^1$. In the aforementioned paper by Sullivan, he asks if it is possible to find a holomorphic version of his example and one of the main  goals of this paper is to provide such an example. 
-
-Theorem 1. Let F be a holomorphic foliation of codimension q on a compact complex Kaehler manifold. If F has a compact leaf with finite holonomy group then every leaf of F is compact with finite holonomy group.
-Another kind of stability problem was posed by Reeb and Haefliger. The question was the stability of compact foliations, that is, if a foliation has all leaves compact is the leaf space Hausdorff? Positive answers to
-this problem arose in the work of Epstein[5], Edwards-Millet-Sullivan[4], Holmann[8], etc. There are plenty situations where the leaf space is not Hausdorff. Sullivan found a example in the $\csheaf^\infty$ case[9], Thurston in the analytic case[9] and Müler in the holomorphic case[8]. The examples of Sullivan and Thurston live in compact manifolds, and Müller’s in a non- compact non-Kaehler manifold. As corollary of the theorem we reobtain Holmann’s result and a special case of Edwards-Millet-Sullivan’s outstand- ing Theorem.
-Corollary 2 ([4],[8]). Suppose M is a complex Kaehler manifold, not necessarily compact. If F is a compact foliation, i.e., every leaf is compact, then every leaf has finite holonomy group. Consequently, there is an upper bound on the volume of the leaves, and the leaf space is Hausdorff.
-%%%%%%%
-Since the pioneering works of Ehresmann,  Haefliger and Reeb For a foliation of dimension $0<q<n$ on a compact $n$-dimensional manifoldThe existence of an upper bound on the volume of the leaves has rather important consequences which provide a description of the local, as well as global, structure of the foliation. The boundedness of volume near any given leaf is equivalent to the finiteness of the holonomy group of that leaf, and also to the Hausdroff separation property for the topology of the leaf space near the leaf ([4], [8], see also §4). Hence, in the presence of a bound on the volume, a structure theorem due to Ehresmann [4, Theorem 4.3] provides a nice picture of the local behavior of the foliation. In the absence of such a bound the geometrical possibilities are somewhat formidable.
-In a celebrated paper \cite{Ep2}, D. B. A. Epstein proved the following theorem:
-\begin{theorem}[D. B. A. Epstein 1972] Let $A: M \times \re\rightarrow{M}$ be a $\csheaf^r$ action 
-($1 < r < \omega$) of the additive group of real numbers on M, with every orbit a circle. Let $M $be a compact three-dimensional manifold possibly with boundary. Then there is a $\csheaf^r $ action
-$A': M \times \sph^1\to{M}$ with the same orbits.
-\end{theorem} 
-This theorem states that the leaves of an oriented foliation by circles of class $C^r$  ($1 < r < \omega$)  on a 3-manifold are the orbits of a
-locally-free action of the circle or, equivalently: any nonsingular vector field tangent to the leaves,
-has the property that all of its orbits are periodic and the periods are uniformly bounded. This latter property is equivalent to the uniform boundedness of the lengths of the orbits. A corollary of Epstein's theorem is that the action of the circle on $M^3$ is locally-free and the orbit space is Hausdorff (\ie it is a surface $\Sigma$) and, therefore, the canonical projection $\pi:M^3\to\Sigma$ is a Seifert fibration.
-
-Soon after the appearance of \cite{Ep2}, it was conjectured that  Epstein's result would be valid in every dimension, however
-in his 1976 paper {\em A counterexample to the periodic orbit conjecture} \cite{Su},
-Dennis Sullivan constructed a foliation by circles on the 5-sphere where the length of the leaves (with respect to any Riemannian metric)  is not locally bounded at some ``bad points''.  The result of both papers \cite{Ep2} and \cite{Su} are landmark results in the theory of foliations. 
-% in particular, by a theorem of Harald Holmann, the foliation is not obtained by integrating a holomorphic
-% vector field. 
-In the case of holomorphic foliations on complex manifolds R. Edwards, K. Millett, D. Sullivan \cite{EMS}
-have shown that if
-
-Suppose M is a compact smooth manifold which is smoothly foliated by compact leaves of dimension d. Suppose that the leaves are oriented in a continuous manner, and that the images of the fundamental classes of the leaves all lie in some open hal[space of the d-dimensional real homology of M. Then there is an upper bound on the volumes of the leaves of M. Consequently, all the holonomy groups of the foliation are finite.
-
-
-A closed complex subspace $Y$ of a compact Kähler manifold $X$ is a minimal submanifold (outside its singular set).  Even more: by the theory of calibrated geometry, Y minimizes volume among all (real) cycles in the same homology class. 
-
-\subsection{Complex 3-dimensional Heisenberg group} The 3-dimensional complex Heisenberg group is the unique simply connected, nonabelian, nilpotent, complex 3-dimensional Lie group. It is represented by upper triangular  $3\times3$ matrices with complex entries as follows:
-
-
-
-\begin{equation}
-G:=\mathcal{H}_3(\co)=\left\{\begin{bmatrix}
-1 & a &  b\\
-0 & 1 & c\\
-0 & 0 & 1\end{bmatrix}\quad : \quad a,b,c \in\co\right\},
-\end{equation}
-under the operation of matrix multiplication given by the rule:
- 
-\begin{equation}\label{heisenbergmultiplication}{\begin{bmatrix}1&a&c\\0&1&b\\0&0&1\\\end{bmatrix}}{\begin{bmatrix}1&a'&c'\\0&1&b'\\0&0&1\\\end{bmatrix}}={\begin{bmatrix}1&a+a'&c+ab'+c'\\0&1&b+b'\\0&0&1\\\end{bmatrix}}.\end{equation}
-Thus as a complex manifold $\mathcal{H}_3(\co)$ is biholomorphic to $\co^3$. From formula
-\ref{heisenbergmultiplication} we see that the Lie group structure on $\co^3$ is given by the product
-$(a,b,c)(a',b'.c')=(a+a',b+b', c+ab'+c')$. We can denote  the elements of $\He$ by  ordered triplets of complex numbers.  The center of $G=\He$ is the subgroup $Z(G)=\left\{(0,0,c)\,:\, c\in\co\right\}\subset\He$. We have that $Z(G)\simeq\co$ and $\He/Z(G)\simeq{\co\times\co}$. We have the central extension given by the non-split short exact sequence:
-\begin{equation}\label{centerexseq}
-0\longrightarrow{Z(G)}\simeq\co\longrightarrow\He\longrightarrow\co\times\co\longrightarrow0
-\end{equation}
- 
- Another equivalent way to represent $G$ is as a pair consisting of a complex number and a column 2-vector:
- \[
- G:=\left\{\left(a,\begin{pmatrix}c\\b\end{pmatrix}\right) \quad:\quad a, b, c \in\co \right\}
- \]
- with multiplication given by the rule:
-  \begin{equation}\left(a,\begin{pmatrix}c\\b\end{pmatrix}\right)
- \left(a',\begin{pmatrix}c'\\b'\end{pmatrix}\right)=\left(a+a',\begin{pmatrix}c+ab'+c'\\b+b'\end{pmatrix}\right)
-  \end{equation}
- \[
- =\left(a+a',\begin{pmatrix}1&a\\0&1\end{pmatrix}\begin{pmatrix}c'\\b'\end{pmatrix}+\begin{pmatrix}c\\b\end{pmatrix}\right)
-\]
- \begin{equation}\left(a,\begin{pmatrix}c\\b\end{pmatrix}\right)
- \left(\mathbf{n}_1,\begin{pmatrix}\mathbf{n}_3\\\mathbf{n}_2\end{pmatrix}\right)=
- \left(a+\mathbf{n}_1,\begin{pmatrix}1&a\\0&1\end{pmatrix}\begin{pmatrix}\mathbf{n}_3\\\mathbf{n}_2\end{pmatrix}+\begin{pmatrix}c\\b\end{pmatrix}\right)
- \end{equation}
- \begin{equation}
- {\begin{bmatrix}1&a&c\\0&1&b\\0&0&1\\\end{bmatrix}}
- {\begin{bmatrix}1&\mathbf{n}_1&\mathbf{n}_3\\0&1&\mathbf{n}_2\\0&0&1\\\end{bmatrix}}={\begin{bmatrix}1&a+\mathbf{n}_1&c+a\mathbf{n}_2+\mathbf{n}_3\\0&1&b+\mathbf{n}_2\\0&0&1\\\end{bmatrix}}
-  \end{equation}
-  
-  \begin{equation}
-  {\begin{bmatrix}1&a+a'&c+ab'+c'\\0&1&b+b'\\0&0&1\\\end{bmatrix}}
-   {\begin{bmatrix}1&\mathbf{n}_1&\mathbf{n}_3\\0&1&\mathbf{n}_2\\0&0&1\\\end{bmatrix}}=
-   \end{equation}
-   \[
-  {\begin{bmatrix}1&a+a'+\mathbf{n}_1&c+ab'+c'+(a+a')\mathbf{n}_2+\mathbf{n}_3\\0&1&b+\mathbf{n}_2\\0&0&1\\\end{bmatrix}}=
-  \]
-  \[
-  \left(a+a'+\mathbf{n}_1,\begin{pmatrix}1&a+a'\\0&1\end{pmatrix}\begin{pmatrix}\mathbf{n}_3\\\mathbf{n}_2\end{pmatrix}+\begin{pmatrix}c+ab'+c'\\b+b'\end{pmatrix}\right)
-  \]
- 
- \begin{equation}\left(a,\begin{pmatrix}c\\b\end{pmatrix}\right)
- \left(\mathbf{n}_1,\begin{pmatrix}\mathbf{n}_3\\\mathbf{n}_2\end{pmatrix}\right)=
- \left(a+\mathbf{n}_1,\begin{pmatrix}1&a\\0&1\end{pmatrix}\begin{pmatrix}\mathbf{n}_3\\\mathbf{n}_2\end{pmatrix}+\begin{pmatrix}c\\b\end{pmatrix}\right)
-\end{equation} 
-
-
-
-
-
-
-
 \subsubsection*{Beauville conjecture}
-However for compact Kähler manifolds if \emph{just one} leaf is compact then all are, moreover the holonomy of the foliation is finite and therefore all the leaves have the same \emph{universal cover}. Therefoer the problem I tried to solve with the techniques of this thesis was the problem of finding the universal covering space of a foliated compact Kähler manifold with all leaves compact. This problem is within the setting of compact Kähler manifolds for which their tangent bundle splits, this is what Beauville's conjecture is about (see \cite{Beauville}).
+\noindent However for compact Kähler manifolds if \emph{just one} leaf is compact then all are, moreover the holonomy of the foliation is finite and therefore all the leaves have the same \emph{universal cover}. Therefoer the problem I tried to solve with the techniques of this thesis was the problem of finding the universal covering space of a foliated compact Kähler manifold with all leaves compact. This problem is within the setting of compact Kähler manifolds for which their tangent bundle splits, this is what Beauville's conjecture is about (see \cite{Beauville}).
 \begin{theorem}[Beauville's conjecture (2002)]\label{Beauville}
         Let $X$ be a compact Kähler variety such that there exists a holomorphic decomposition of its tangent bundle
         \[
@@ -1335,29 +1256,512 @@ Note that for such manifolds $X$ they are all \emph{polarized} manifolds. Then t
 
 \noindent\emph{\bf Idea:} Look for cases in which there exist descriptions of the sets $X_{2k}$ that allow us to describe these sets as Gromov-Hausdorff limits and make use of bounds given in \cite{D-SS} to determine the rate of growth of the volume of the symplectic leaves.
 
+\chapter{Singular holomorphic foliations and Kähler manifolds}\label{Singular-foliations}
+  \pagestyle{fancy}
+  \fancyhf{}
+  \fancyhead[LE]{\rightmark}
+  \fancyhead[RO]{\leftmark}
+  \fancyfoot[C]{\thepage}
+\section{Isolated singularities}
+\noindent The ultimate purpose of this thesis is to answer the quation of wether or no a \emph{singular holomorphic foliation} on a \emph{singular Kähler variety} with all leaves compact in integrable. A simpler version of this problem is to ask the same for foliations with isolatied singulaties, in this case the answer is \emph{\bf yes} and the solution relies on the same machinery developed so far and was solved by my thesis advisor Alberto Verjovsky Solá and Alexander J.C. in \cite{A-V}, concretely they proved
+\begin{theorem}[Alexander,Verjovsky]\label{AlexVer}
+  Let $\mathfrak{F}$ be a holomorphic foliation of codimension $n-k$ defined ona neighborhood $U$ of the origin in $\con$, $k\in\{1,\dots,n-1\}$, nonsigular in $U\setminus\{0\}$. Suppose there exist a positive constant $K\in\re^{+}$ such that for any leaf $L$ of $\mathfrak{F}$ we have
+  \[
+    \mathrm{Vol}g_{2k}(L)\leq K.
+  \]
+  Then every leaf is closed in $U\setminus\{0\}$ and is thus a $k$-dimensional variety. The leaves that are also closed sets of $U$ are the separatices and there exist at least one separatrix. Let $\sig=\sig(\mathfrak{F})$ be the union of all separatrices, if $\hsheaf_{2k}(\sig)<\infty$, then there exist a neighborhood $V$ of the origin such that
+  \begin{enumerate}
+    \item $\sig$ is a purely $k$-dimensional subvariety of $V$ and in  paricular has a finite number of irreducible components.
+    \item If $\{L_n\}_{n\in\nat}\subset\mathfrak{F}$ converges to any subset of $\sig$, then it converges to all $\sig$.
+    \item There exist a pointed $(n-k)$-singular space $(S,p)$ and a surjective holomorphic map $\pi:V\to S$ such that $\pi^{-1}(p)=\sig$ and $\pi^{-1}(z)$ is a leaf of the foliation that is not $\sig$, for all $z\in S\setminus\{p\}$
+    \end{enumerate}
+  \end{theorem}
+  In this theorem the singularity is isolated and we can identify the singular leaves of the foliation, this are the so-called \emph{\bf ``separatrices''}, which are the leaves of of the foliation in $U\setminus\{0\}$ such that their closure in $U$ contains $0$, informally it can be thought of as the leaves that pass through the singularity. Thus the leafspace of the foliation is a singular complex space $S$ of dimension $n-k$ and the map $\pi$ is a ``first integral'' of the foliation or rather it has $n-k$ first integrals.
+  One of the key ingredients of the proof is to show that the leaf equivallence realation is \emph{closed}, this of couse comes from Bishop's results, then its easy to show that the quotient topology is Hausdorff and that the quoatient space is an analytic variety.  
+
+  Now, in this setting is possible to extend this result for \emph{non-isolated} singularities provided that the codimension of the \emph{singular set} of the foliation is {\bf large enough} this follows from the works of Mattei, Malgrange, Moussu and Ramis many of them are equally called ``Frobenius avec singulartés'', although not all of the see \cite{MM}, \cite{MalgrangeI}, \cite{MalgrangeII} and \cite{Ramis}.
+  
+\section{Closed equivallence relations}
+\noindent Let $M$ be a connected compact Kähler manifold of complex dimension $n$ and Kähler form $\omega$. Let $\mathfrak{F}$ be a \emph{singular holomorphic foliation} of rank $k$ i.e. a coherent involutive subsheaf of $TM$ with generic rank, such that $TM/\mathfrak{F}$ is torsion free, let $S=\mathrm{Sing}(\mathfrak{F})$ the singular set of the foliation (the analytic set where $TM/\mathfrak{F}$ is not locally free) compare with section \ref{foliations}. Following Alexander-Verjovsky \cite{A-V} and Reifen \cite{Reiffen}, take the closures of leaves in $M$, for a leaf $L$ of $\mathfrak{F}$ write $A_L=\overline{L}$, note that for regular leaves $\mathrm{Vol}(A_L)=\mathrm{Vol}(L)$. Let us define the following equivalence relation
+\begin{definition}[The foliated relation]
+  For $\{x,y\}\subset M$ we say that $x\sim y$ if there is a finite sequence of regular leaves $\{L_1,\dots,L_m\}$ such that
+  \[
+    x\in A_{L_1},\quad y\in A_{L_m}, \quad A_{L_j}\cap A_{L_{j+1}}\neq\emptyset\,\forall j\in\{1,\dots,m-1\}.
+  \]
+  If $x\sim y$, the set of leaves $\{L_1,\dots,L_m\}$ is called a path from $x$ to $y$. The full separatrix set is definmed as
+  \begin{equation}\label{separatrix}
+    \sig=\bigcup_{A_L\cap S\neq\emptyset}A_L.
+    \end{equation}
+ \end{definition}
+ Clearly $\sim$ is an equivallence relation. The space $Q=M/\sim$ is equiped with the quotient topology and $q:M\to Q$ is the quotient map. The following theorem stablishes a generalization of the theorem \ref{AlexVer}
+ \begin{theorem}\label{closed-quotient}
+   Let $M$ be a connected compact Kähler manifold of complex dimension $n$, let $\mathfrak{F}$ a posibly singular holomorphic foliation of complex leaf dimension $k$, where $0<k<n$ and with singular set $S=\mathrm{Sing}(\mathfrak{F})$ and full separatrix set $\sig$, let $\sim$ be the foliated equivallence, then suppose the following
+   \begin{enumerate}
+     \item There exist a real positive number $C$ such that $\mathrm{Vol}_{2k}(L)\leq C$ for every regular leaf $L$ of the foliation $\mathfrak{F}$;
+     \item $\dim_{\co}(S)<k$;
+     \item $\hsheaf^{2k}(\sig)<\infty$.
+   \end{enumerate}
+   Then $\sig$ is a compact pure $k$-dimensional analytic subset containging $S$. Its connected components are precisely the equivalence classes meeting $S$. Every equivallece class is a compact regular leaf and the relation $\sim$ is closed in $M\times M$ therefore $Q$ is a compact Hausdorff space.
+ \end{theorem}
+ The previous theorem does not yet stablishes an analytic structure for the quotient, that however is comming in later after another discussion.
+ The proof of Theorem \ref{closed-quotient} is que consequence of the following lemmas:
+ \begin{lemma}\label{lem:closures}
+   Let $M^{\circ}=M\setminus S$ and let $L$ be a regular leaf of $\mathfrak{F}$, if $L$ has finite volume, then it is closed in $M^{\circ}$ and $A_L$ is a compact irreducible pure $k$-dimensional analytic subvariety of $M$ with $A_L\setminus S=L$.
+ \end{lemma}
+ \begin{proof}
+Suppose $p\in\overline L\cap M^\circ$ and $p\notin L$, take a foliation chart with coordinates $(z,w)\in U=\Delta^k\times\Delta^{n-k}$ around $p$. Let $V$ be a smaller foliated chart with compact closure in $U$. A plaque is a set with $\{w=\text{constant}\}$, then $L$ must meet infinitely many distinct plaques whose transverse parameters approach that of $p$. Indeed, if only finitely many plaques were involved, a convergent subsequence of points on one of them would place $p$ on that same plaque and hence on $L$.
+
+The portions of these plaques over a fixed smaller $z$-polydisc are pairwise disjoint and have a common positive lower volume bound. This follows from the uniform comparison of the coordinate metric with the Kähler metric on $V$. Their union has infinite volume, therefore $L$ is closed in $M^\circ$. The same argument also shows that locally only finitely many plaques of $L$ meet a smaller foliated chart, so $L$ is an embedded analytic submanifold of $M^\circ$.
+
+By applying the Theorem~\ref{Rem-Stein} in coordinate neighborhoods of $S$, we have that $A_L$ is an analytic set of pure dimension $k$ and compactness follows from compactness of $M$. A connected complex manifold is irreducible as an analytic space; since $L$ is dense in $A_L$, the latter is irreducible. The analytic subset $A_L\cap S$ is proper in $A_L$, and therefore has dimension at most $k-1$ and zero $2k$-dimensional measure. It follows that adjoining it does not change volume.
+\end{proof}
+
+\begin{lemma}\label{lem:limit}
+Assume (i) and (ii) of Theorem~\ref{closed-quotient}. Every Hausdorff limit of leaf closures is a connected finite union of leaf closures. In particular, the entire limit is contained in one equivalence class for $\sim$.
+\end{lemma}
+
+\begin{proof}
+Let $A_{L_j}\to A$. By Lemma~\ref{lem:closures} and Theorem~\ref{bishop-sequence}, $A$ is compact, connected, analytic, and pure $k$-dimensional. It has finitely many irreducible components,
+\[
+ A=A_1\cup\cdots\cup A_r.
+\]
+Finiteness follows from local finiteness of the irreducible decomposition and compactness.
+
+On $M^\circ$, the set $A$ is saturated by plaques. To see this, take a point $p\in A\cap M^\circ$, approximating points $p_j\in A_{L_j}$ in a foliation chart, and write their transverse coordinates as $w_j\to w$. The corresponding plaques are contained in $A_{L_j}$ and converge to the plaque through $p$. Thus that plaque is contained in $A$. Since $A$ is analytic of dimension $k$, it is locally a finite union of plaques. In particular, it is nonsingular away from $S$, and distinct irreducible components can meet only in $S$.
+
+The inequality $\dim S<k$ ensures that no $A_i$ is contained in $S$. The complement of a proper analytic subset in an irreducible complex analytic space is connected. Hence $A_i\setminus S$ is connected. Locally it is a plaque, so it is contained in one regular leaf. Conversely, saturation and continuation along that leaf show that the whole leaf lies in $A_i\setminus S$: it cannot pass to another component at a regular point. Therefore
+\[
+ A_i=\overline{L_i}
+\]
+for a regular leaf $L_i$.
+
+The intersection graph of the finite family $A_1,\ldots,A_r$ is connected. Otherwise $A$ would be the disjoint union of two nonempty compact sets. A path in this graph gives a finite chain of intersecting leaf closures between any two components. All points of $A$ are therefore equivalent.
+\end{proof}
+
+\begin{cor}\label{cor:covered}
+Under (i) and (ii), every point of $S$ belongs to a leaf closure meeting $S$. Consequently $S\subset\Sigma$.
+\end{cor}
+
+\begin{proof}
+Given $s\in S$, choose $p_j\in M^\circ$ tending to $s$ and let $L_j$ be their leaves. Pass to a Hausdorff-convergent subsequence of $A_{L_j}$. Its limit contains $s$. Lemma~\ref{lem:limit} expresses the limit as a finite union of leaf closures, one of which contains $s$.
+\end{proof}
+
+\begin{prop}\label{prop:sigma}
+Under (i)--(iii), the set $\sig$ is a compact analytic set of pure dimension $k$, moreover its a finite union of separatrix closures. Each connected component of $\sig$ is exactly one equivalence class for $\sim$.
+\end{prop}
+
+\begin{proof}
+First, note that on $M^\circ$, the set $\sig$ is saturated, this is because in any foliated chart, every plaque that meets $\sig$ is completery contained in $\sig$ by lemma \ref{lem:closures} and corollary \ref{cor:covered}. In a smaller chart, each of such plaquse contributes a fixed positive minimum amount of $2k$-volume. The finiteness of $\hsheaf^{2k}(\sig)$ therefore implies that only finitely many plaques occur there. It follows that $\sig\setminus S$ is closed and analytic in $M^\circ$, of pure dimension $k$.
+
+Its volume is locally finite up to $S$, so Bishop's generalization of Remmert--Steins's extension makes
+\[
+ Z=\overline{\sig\setminus S}
+\]
+an analytic subset of $M$. There are no additional points in $M^\circ$, because $\sig\setminus S$ is already closed there. Any additional points lie in $S$, which is contained in $\sig$ by Corollary~\ref{cor:covered}. Conversely, every point of $\sig$ lies in the closure of one of its regular leaves, therefore $Z=\sig$.
+
+Write the finite irreducible decomposition as $\sig=A_1\cup\cdots\cup A_N$. As in Lemma~\ref{lem:limit}, each $A_i\setminus S$ is one regular leaf and $A_i$ is its closure. Each component  $A_i$ meets $S$ at a regular point, which, by the definition of $\sig$, belongs to a leaf whose closure meets $S$.
+
+The connected components of $\sig$ are the unions indexed by the connected components of the intersection graph of the $A_i$. Hence points in any one connected component are joined by a finite chain of leaf closures. No chain can leave $\sig$. Indeed, a leaf closure outside this family is disjoint from $S$ and is a compact regular leaf by Lemma~\ref{lem:closures}. It cannot intersect $\sig$ at a regular point, because distinct regular leaves are disjoint, and it cannot intersect it at a singular point because it avoids $S$. This also proves that every equivalence class outside $\sig$ is a single compact regular leaf.
+\end{proof}
+
+Now we are ready for the proof of the Theorem~\ref{closed-quotient}, here we combine the previous lemmas and Proposition~\ref{prop:sigma}, the analytic structure of the quotient will be discussed later.
+\begin{proof}[Proof of Theorem~\ref{closed-quotient}]
+Proposition~\ref{prop:sigma} gives the assertions concerning $\sig$ and the equivalence classes. It remains to prove closedness of
+\[
+ R=\{(x,y)\in M\times M:x\sim y\}.
+\]
+Suppose $(x_j,y_j)\in R$ and $(x_j,y_j)\to(x,y)$. There are two cases after passage to a subsequence.
+
+First, suppose the equivalence class of $(x_j,y_j)$ meets $S$ for infinitely many $j$. There are only finitely many such classes, namely the connected components of $\sig$. By taking a further subsequence such that one fixed component contains both $x_j$ and $y_j$, since the componets are closed it follows that both limits are in the same component and therefore $x\sim y$.
+
+Otherwise, $x_j$ and $y_j$ lie on the same compact regular leaf $L_j$ disjoint from $\sig$. Bishop compactness gives a subsequence $L_j\to A$, thus both $x$ and $y$ belong to $A$. By Lemma~\ref{lem:limit}, all points of $A$ belong to one equivalence class and again $x\sim y$. This proves that $R$ is closed.
+
+To prove that $Q$ is Hausdorff, first observe that $q$ is closed, let $F\subset M$ be closed, $M$ compact therefore $F$ is compact. Now, its saturation is the projection of
+\[
+ R\cap(M\times F),
+\]
+which is compact (since the canonnical projections are proper) and hence closed, thus the quotient map $q:M\to Q$ is closed. Lastly, take distinct equivalence classes $K_1,K_2$, which are disjoint compact subsets of $M$. Choose disjoint open neighborhoods $O_1,O_2$ of them, then the sets
+\[
+ V_i=Q\setminus q(M\setminus O_i),\quad i=1,2,
+\]
+are open neighborhoods of the corresponding quotient points with $q^{-1}(V_i)\subset O_i$, since they are disjoint we have that $Q$ is Hausdorff. Finally $Q$ is compact as a continuous image of $M$.
+\end{proof}
+
+\begin{prop}[A weaker geometric assumption]\label{prop:weaker}
+Assume (i) and (ii), and replace (iii) by the requirement that there are only finitely many equivalence classes meeting $S$, each of which is closed in $M$. Then $M/{\sim}$ is compact Hausdorff.
+\end{prop}
+
+\begin{proof}
+Corollary~\ref{cor:covered} still applies. A class avoiding $S$ is a single compact regular leaf, since any intersection of distinct leaf closures lies in $S$. The two-case sequential proof above therefore applies without change.
+\end{proof}
+
+Finite measure of $\sig$ implies the finiteness and closedness required in Proposition~\ref{prop:weaker}. It is not necessary for Hausdorffness: the pencil of lines through a point in $\cp^2$ has bounded leaf areas and quotient a single point, although $\sig=\cp^2$ has infinite $\hsheaf^2$-measure. Whether (i) and (ii) alone imply Hausdorffness is yet unknown.
 
 
+Note here that the proof of Theorem~\ref{closed-quotient}, with the volume bound assumed, uses only a smooth Hermitian metric on a compact complex manifold. Closedness of the K\"ahler form is used in the homological volume computations in the next examples.
+
+\section{The global complex analytic structure of the quotient}\label{sec:analytic}
+
+\noindent In this section the analytic structure of the quotent space will be stablished, the quotient ringed structure is the usual one qiven by the pushforward of the ringed structure of the original manifold. For regular holomorphic leaf quotients there is the great article by Holmann (compare with \cite{Holmann}); for analytic quotients and invariant holomorphic functions see Cartan \cite{Cartan2}.
+
+\begin{theorem}[Global analytic quotient]\label{thm:analytic}
+Under hypotheses \textup{(i)--(iii)} of Theorem~\ref{closed-quotient}, the space $Q=M/{\sim}$ has a canonical structure of a normal compact complex analytic space of dimension $n-k$. The projection
+\[
+ q:M\longrightarrow Q
+\]
+is a proper surjective holomorphic map with connected, pure $k$-dimensional fibers, and
+\[
+ \mathcal O_Q=q_*\mathcal O_M.
+\]
+Its fibers are exactly the prescribed finite-chain classes of leaf closures. In addition, $R=M\times_Q M$, taken with its reduced structure, is a pure $(n+k)$-dimensional analytic subset of $M\times M$.
+\end{theorem}
+
+For the proof of this theorem, the theory of analytic cycles and cycles spaces will be stablished in a short summary of the necessary results. This will follow the woks by Bartlet \cite{Barlet} and his student Mathieu \cite{Mathieu}
+
+\subsection{Analytic cycles}
+\begin{definition}
+  Let $X$ be a reduced complex analytic space and $n\in\zah$, a $n$--cycle of $X$ (or in $X$) is a formal finite linear combination
+  \[
+    Z=\sum^k_{j=1}m_j Z_j\quad m_j\in\nat
+  \]
+  Where $\{Z_j\}_{j=1}^k$ is a locally finite family of $n$ dimensional family  of irreducible analytic subsets of $X$ which are pairwise distinct.
+  \end{definition}
+  \begin{definition}
+    The support of a cycle $Z$ denoted as $\mathrm{Supp}(Z)$ or $|Z|$ is the analytic subset defined if 
+    \[
+     Z=\sum_{j=1}^kZ_j\quad\text{then}\quad\mathrm{Supp}(Z)=\bigcup_{j=1}^kZ_j.
+   \]
+   A cycle is called compact if its support is compact.
+    \end{definition}
+    Note here that the set of compact $n$--cycles denoted as $\csheaf_n(X)$ is an abelian monoid since the finite union of compact sets is compact. Moreover Daniel Barlet proved that the set $\csheaf_n(X)$ is an analytic space of finite dimension, see \cite{Barlet}. In contrast, a cycle is closed if its support is closeed and the set of closed analytic $n$--cycles is denoted as $\csheaf^{loc}_n(X)$. The set of all closed $n$--cylces is still an abelian monoid and has an analytic structure, however its an \emph{infinite dimensional} analytic structure defined by Mathieu, see \cite{Mathieu}. With this, an analytic family of cycles paramaetrized by the analytic set $S$ will be denoted as $\{Z_s\}_{s\in S}$ and is defied as an analytic map
+    \[
+      \chi:S\to\csheaf_n^{loc}(X)\quad s\mapsto Z_s.
+    \]
+    Now, the analytic structure of a  family of cycles $\{Z_s\}$ does not deppend on $S$ a ``reparametrization'' should have the same analytic structure, i.e. the struture of the immage is enough. This is where the ``propper mapping theorems'' come in to play
+    \begin{theorem}[Remmert's proper mapping theorem]\label{remmert-proper}
+      Let $f:X\to Y$ be a proper holomorphic map between complex analytic spaces. Then $f(X)$ is a closed analytic subset of $Y$. More generally, if $A\subseteq X$ is an analytic subset and $f|_A$ is proper, then $f(A)$ is analytic in $Y$.
+      \end{theorem}
+      Now, for compact leaves this theorem a is enough since for a holomorphic foliation $\mathfrak{F}$ on compact leaves on a compact complex manifold $M$. We shall se that, $\mathfrak{F}$ defines a holomorphic mapping $M\to C_k(M)$ which will define the quotient strucutre.
+      \begin{definition}[The graph of a family of cycles]
+        The graph of an analytic family of cycles  $\{Z_s\}_{s\in S}$ is the analytic subset if $S\times Z$ defined as
+        \[
+          G=\{(s,z)\in S\times Z\,|\,z\in|Z_s|\}.
+        \]
+      \end{definition}
+      The graph stablishes an analytic subset for any family of analytic cyles. Barlet in 1975 stablishes the inverese, a way to determine when an analytic subset is the graph of a family of cyles, compare with \cite{Barlet}. The following theorem is the proper (in the sense of proper mapping to a product) version of Barlet's fiber-cycle construction; see \cite[Proposition~1, p.~1161]{Mathieu}, which states the normal-base, constant-corank criterion. Here constant corank means that the local dimension of every fiber is $k$.
+
+      \begin{theorem}[Analytic family of fiber cycles]\label{thm:cycles} Let $T$ be a connected normal complex space and $X$ a reduced complex space, and let $G\subset T\times X$ be a reduced analytic subset proper over $T$. Suppose that every irreducible component of $G$ maps surjectively to $T$ with pure $k$-dimensional fibers. There is a holomorphic map
+        \[
+          \Phi:T\longrightarrow\mathcal C_k(X)
+        \]
+        whose value at $t$ has support $G_t=\{x:(t,x)\in G\}$. The multiplicities are uniquely specified by requiring the generic fibers to have multiplicity one.
+      \end{theorem}
+      However, I want to write a brief comment on the more general case. For non-compact cycles, we can still guarantee that the image unther an analytic mapping of an analytic set is an analytic subset provided that the mapping in question is similar enough to a proper mapping. To be more precise there are two definitions of what I am refering to and their corresponding generalization of Remmert's result, see \cite{Mathieu}
+
+      \begin{definition}
+        A map $f:X\to Y$ is semi-proper if for every $y\in Y$ there exist a neighborhood $V$ of $y$ and a compact subset $K\subseteq X$ such that
+        \[
+          f(X)\cap V=f(K)\cap V.
+        \]
+      \end{definition}
+      \begin{theorem} [Kuhlmann]
+        Let $f:X\to Y$ be a semi-proper holomorphic map between reduced finite-dimensional complex analytic spaces. Then
+        \[
+          f(X)\subseteq Y
+        \]
+        is a closed analytic subset.
+      \end{theorem}
+      \begin{definition}
+        A holomorphic map $f:X\to Y$ is quasi-proper if for every $y\in Y$ there exist a neighborhood $V$ of $y$ and a compact subset $K\subseteq X$ such that every irreducible component of every nonempty fiber $f^{-1}(y')$, for $y'\in V$, intersects $K$.
+        \end{definition}
+      \begin{theorem}
+        If $f:X\to Y$ is quasi-proper, then $f(X)$ is a closed analytic subset of $Y$.
+      \end{theorem}
+      The relationship between $*$-proper mappings is the following:
+      \[
+        \text{proper}\implies\text{quasi-proper}\implies\text{semi-proper} 
+      \]
+      Now for the quotient stucture defined by the equivalenece relation $R_{\varphi}$ for a semi-proper analytic map $\varphi:X\to Y$, where $x R_{\varphi} y$ if and only if $\varphi(x)=\varphi(y)$. The quotient $Q=X/R_{\varphi}$ has a canonical ringed structure $(Q,\osheaf_\varphi)$ defined for all $V\subset Q$ as $\osheaf_{\varphi}(V)=\varphi_{*}\osheaf_X(q^{-1}(V))$ where $q:X\to Q$ is the quotien map. The ring structure of germs of functions that are constant on the clases of $R_{\varphi}$ --also the fibers of $q$--.
+      \begin{theorem}\label{thm:quotient-structure}
+        Let $X$ be a weakly normal analytic space of finite dimension. Let $Y\subset E$ be an open set of $E$ a infinite dimensional Banach space. Let $\varphi:X\to Y$ a semi-proper analytic map and $R_{\varphi}$ its equivallence relation with $Q=X/R_{\varphi}$ and $(Q,\osheaf_{\varphi})$ its quotient ringed space. Then $Q$ is a weakly normal analytic space of finite dimesnion.
+        \end{theorem}
+        \subsubsection{Proof of the analytic struture of the leafspace}
+
+        \begin{proof}[Proof of Theorem~\ref{thm:analytic}]
+          Let $U=M\setminus\sig$, by Theorem~\ref{closed-quotient}, $\sig$ is either empty or a proper compact pure $k$-dimensional analytic set, $S\subset\sig$, and $U$ is saturated by compact regular leaves. We know that every equivalence class is a connected compact pure $k$-dimensional analytic set and that $R$ is closed in $M\times M$. To prove the theorem we proceen in four steps:
+
+          \smallskip\noindent\emph{1. The regular relation.}
+          The uniform volume bound implies finite holonomy for every leaf in $U$ by the compact-leaf criterion (as showed before ib \ref{kahlerEMS}) \cite[Theorems~4.2--4.3]{Epstein1}. Reeb stability and the holomorphic transverse structure give local leaf quotients $T/H$, where $T$ is a transverse complex disc of dimension $n-k$ and $H$ is the finite holonomy group. Consequently
+            \[
+              R_0=R\cap(U\times U)
+            \]
+          is analytic of pure dimension $n+k$. Near a pair of points on one leaf its branches are given in foliation coordinates by equations $w'=h(w)$ for finitely many holomorphic transverse transformations $h$; the two longitudinal coordinates are free. These descriptions also show that both projections $R_0\to U$ are open.
+
+          \smallskip\noindent\emph{2. Extending the relation across the separatrix set.}
+      Set $G=\overline{R_0}^{\,M\times M}$ the closure of $R_0$ in $M\times M$. Closedness of $R$ gives $G\subset R$. No equivalence class has one point in $\sig$ and one point in $U$. Since $R$ is closed, each mixed pair has a neighborhood disjoint from $R$. Thus
+      \[
+      G\setminus R_0\subset\sig\times\sig.
+      \]
+      It follows that $R_0$ is a closed analytic subset of $(M\times M)\setminus(\sig\times\sig)$ and arround mixed pairs it is empty. Since
+      \[
+      \dim(\sig\times\sig)=2k<n+k=\dim R_0,
+      \]
+      then Bishop's generalization of Remmert--Stein extension theorem makes $G$ a compact pure $(n+k)$-dimensional analytic subset of $M\times M$. Nothe that if $\sig$ is empty, then $G=R_0$. Also, the diagonal of $M$ lies in $G$, because the diagonal of the dense open set $U$ lies in $R_0$.
+
+      Let $G_i$ be an irreducible component of $G$, endowed with its reduced structure, and let $p:G_i\to M$ be each projection, these projections are both proper. For $a\in M$, the fiber $p^{-1}(a)$ is contained in the class $R_a$, so every irreducible component of this fiber has dimension at most $k$. For the second projection this uses the symmetry of $R$. Compare with \cite{Mathieu}.
+
+      For the reverse inequality, take a point $z\in p^{-1}(a)$ and local coordinates $t_1,\ldots,t_n$ on $M$ centered at $a$. The fiber is cut out in the pure $(n+k)$-dimensional space $G_i$ by the $n$ holomorphic equations
+      \[
+      t_1\circ p=\cdots=t_n\circ p=0.
+      \]
+      Every local irreducible component of their common zero set therefore has dimension at least $(n+k)-n=k$. Hence every nonempty fiber of $p$ is pure $k$-dimensional. Remmert's theorem makes $p(G_i)$ an analytic subset of $M$, and the dimension theorem gives
+      \[
+      \dim p(G_i)=\dim G_i-k=n.
+      \]
+      A connected complex manifold has no proper analytic subset of its own dimension, so $p(G_i)=M$.
+
+      Thus each component of $G$ is proper and surjective over $M$, with constant corank $k$. The base is the smooth manifold $M$, which is normal. Theorem~\ref{thm:cycles} therefore applies with base $M$.
+
+      \smallskip\noindent\emph{3. The cycle map and its fibers.}
+      Apply theorem \ref{thm:cycles} to the first projection of $G$. It gives a holomorphic map
+      \[
+      \Phi:M\longrightarrow\mathcal C_k(M),\qquad
+      |\Phi(x)|=G_x\subset R_x,
+      \]
+      where $R_x$ is the equivalence class of $x$ and $|\cdot|$ denotes cycle support. Choose a dense open set $V\subset M$ on which the cycles $\Phi(x)$ are reduced. Let $x\in U$. By Theorem~\ref{closed-quotient}, the class $R_x$ is the compact
+      leaf $L_x$, and the inclusions $R_0\subset G\subset R$ give
+      $G_x=L_x$. If moreover $x\in V$, the cycle $\Phi(x)$ is reduced, so
+      $\Phi(x)=[L_x]$. In particular, for $(x,y)\in R_0$ with $x,y\in V$,
+      \[
+      \Phi(x)=[L_x]=[L_y]=\Phi(y).
+      \]
+      Put $V_U=V\cap U$. Each projection $p_j:R_0\to U$ is open and surjective. If $W\subset R_0$ is nonempty and open, then $p_j(W)$ is nonempty and open in $U$, and hence meets $V_U$. Thus $p_j^{-1}(V_U)$ is dense and open in $R_0$. Their intersection
+      \[
+      D=p_1^{-1}(V_U)\cap p_2^{-1}(V_U)
+      \]
+      is dense in $R_0$. On $D$ the two cycles are equal, including their multiplicities, since both are the reduced cycle of the same leaf. The cycle space is Hausdorff, so the equality locus of the two continuous maps $\Phi\circ p_1$ and $\Phi\circ p_2$ is closed. Equality therefore holds throughout $R_0$ and then throughout its closure $G$. We obtain
+      \begin{equation}\label{eq:equal-on-G}
+      (x,y)\in G\quad\Longrightarrow\quad\Phi(x)=\Phi(y).
+      \end{equation}
+
+      Every leaf closure $A_L$ satisfies $A_L\times A_L\subset G$. To verify this, take $x,y\in L$ and a path in $L$ joining them. A finite chain of foliation chartes along the path supplies a holomorphic transport map between small transversals through $x$ and $y$. Choose points $x_j\in U$ on the first transversal tending to $x$, and transport them to points $y_j\to y$. Indeed, in a foliation chart $\sig\cap M^\circ$ is a finite union of plaques. Its intersection with a sufficiently small transversal is therefore finite, and its complement is dense because $n-k>0$. Saturation of $U$ ensures that the transported points also belong to $U$. The points $x_j,y_j$ lie on the same leaf in $U$, so $(x_j,y_j)\in R_0$. Hence $(x,y)\in G$. Closing in each factor proves the assertion for $A_L$.
+
+      By \eqref{eq:equal-on-G}, $\Phi$ is constant on each $A_L$. It is therefore constant on every finite chain of intersecting leaf closures, hence on every $R$-class. Conversely, if $\Phi(x)=\Phi(y)$, the diagonal inclusion gives
+      \[
+      x\in G_x=|\Phi(x)|=|\Phi(y)|=G_y\subset R_y,
+      \]
+      so $x\sim y$. We have proved
+      \begin{equation}\label{eq:fibers}
+      \Phi(x)=\Phi(y)\quad\Longleftrightarrow\quad x\sim y.
+      \end{equation}
+      This also shows $G=R$. If $x\sim y$, then $\Phi(x)=\Phi(y)$ and hence $G_x=G_y$. The diagonal inclusion gives $y\in G_y$, so $y\in G_x$ and $(x,y)\in G$. Together with $G\subset R$, this proves equality.
+
+      \smallskip\noindent\emph{4. The normal analytic structure.}
+      The map $\Phi$ is proper because $M$ is compact and the cycle space is Hausdorff. Its image $Z=\Phi(M)$, with its reduced structure, is a compact complex analytic space by Remmert's theorem. Since $M$ is normal, $Q$ is normal and $q$ has connected fibers and $q_*(\osheaf_M)=\osheaf_Q$ by theorem \ref{thm:quotient-structure}. Now every fiber of $\Phi$ is connected by \eqref{eq:fibers} and Theorem~\ref{closed-quotient}, moreover, the fibers of $q$ are exactly the $R$-classes. Therefore the induced continuous bijection $M/{\sim}\to Q$ is a homeomorphism, by compactness and Hausdorffness and we can transfer the normal analytic structure by the identity $\mathcal O_Q=q_*\mathcal O_M$. This characterizes the resulting structure intrinsically. Finally the fibers have pure dimension $k$, so $\dim Q=n-k$.
+      
+%%      \[
+%%      M\xrightarrow{q_{\mathrm{an}}}Q_{\mathrm{an}}
+%%        \xrightarrow{\nu}Z.
+%%      \]
+%%      Since $M$ is normal, $Q_{\mathrm{an}}$ is normal, $q_{\mathrm{an}}$ has connected fibers, and $(q_{\mathrm{an}})_*\mathcal O_M=\mathcal O_{Q_{\mathrm{an}}}$, see \cite{GAGA}. Every fiber of $\Phi$ is connected by \eqref{eq:fibers} and Theorem~\ref{closed-quotient}. Consequently the finite map $\nu$ is bijective and the fibers of $q_{\mathrm{an}}$ are exactly the $R$-classes. The induced continuous bijection $M/{\sim}\to Q_{\mathrm{an}}$ is a homeomorphism, by compactness and Hausdorffness. Transfer the normal analytic structure through it.
+      \end{proof}
+
+      \noindent\emph{\bf A note on Cartan and invariant holomorphic functions:}
+      Cartan's work on analytic quotients \cite{Cartan2} relates the quotient structure to holomorphic functions constant on equivalence classes. In the present construction this description follows from Stein factorization. For every open set $W\subset Q$,
+      \[
+      \mathcal O_Q(W)\xrightarrow{\ q^*\ }
+      \mathcal O_M(q^{-1}(W))
+      \]
+      is an isomorphism. Indeed, the reduced analytic sets underlying the fibers are compact and connected, so every holomorphic function on $q^{-1}(W)$ is constant on each fiber, and the direct-image identity in Step~4 gives its holomorphic descent. Local coordinates in an analytic embedding of $W$ pull back to invariant holomorphic functions separating the fibers over $W$. For a finite holonomy group $H$, the transverse chart $T/H$ has the invariant structure sheaf $(\pi_*\mathcal O_T)^H$, where $\pi:T\to T/H$ is the orbit map.
+
+      \subsubsection{Relation with Reiffen's leaf spaces}
+      In \cite[Section~3, p.~280]{Reiffen}, Reiffen defines a family of regular leaves is called connected when any two members can be joined by a finite sequence of leaves with intersecting closures. This is the same finite-chain condition used in the definition of $\sim$.
+      \begin{theorem}[Reiffen]
+        Let $L$ be a regular leaf of the foliation $\mathfrak{F}$ of $M^{\circ}$. Then the following are equivalent
+        \begin{enumerate}
+          \item[a)] $A_L$ is a proper separatrix of $\mathfrak{F}$;
+          \item[b)] $L$ is a closed subset of $M^{\circ}$ and $A_L\cap S$ has $2k$--Hausdorff measure zero;
+          \item[c)] $L$ has a locally finite Hausdorff $2k$--measure as a subset of $M$.
+        \end{enumerate}
+      \end{theorem}
+      This restult stablishes the equivalent conditions for any separatrix, this is a more complete version of lemma \ref{lem:closures}. Now for how the behavior arround the singular set, there is the following conditions for the leaves (compare with \cite[pp.~280]{Reiffen}):
+      \begin{enumerate}
+        \item For every $x\in S$ there is a regular leaf $L$ with $x\in A_L$
+        \item Every regular leaf is a closed subset of $M^{\circ}$
+        \item For ever regular leaf $L$, $A_L\cap S$ has Hausdorff $2k$--measure zero.
+        \item For every regular leaf $L$ has a locally finite Hausdorff $2k$--measure as a subset of $M$.
+      \end{enumerate}
+      These conditions concern the covering of the singular set by leaf closures, closedness of regular leaves outside the singular set, and analytic extension of those leaves. Note that 3 and 4 are equivalent and mean that every leaf defines a proper separatrix. Lemma~\ref{lem:closures} and Corollary~\ref{cor:covered} establish these properties under hypotheses~\textup{(i)} and~\textup{(ii)} of Theorem~\ref{closed-quotient}.
+
+      Reiffen also considers the family
+      \[
+      \mathcal L_{\mathrm{int}}
+      =\{L:\text{there is a regular leaf }L'\ne L
+                \text{ with }A_L\cap A_{L'}\ne\varnothing\},
+      \]
+      denoted by $L^*$ in \cite[Section~3]{Reiffen}. Under hypothesis~\textup{(iii)}, this family is finite: two distinct leaf closures can intersect only in $S$, and Proposition~\ref{prop:sigma} gives only finitely many leaf closures meeting $S$.
+
+      For a codimension-one foliation, Reiffen's Proposition~4.7 \cite[pp.~284]{Reiffen} states that closedness of the regular leaves outside the singular set, finiteness of $\mathcal L_{\mathrm{int}}$, and Hausdorffness of the space obtained by identifying maximal connected families yield a holomorphic first-integral map to a Riemann surface. Theorem~\ref{closed-quotient} establishes Hausdorffness of the quotient on $M$ from the volume and dimension hypotheses, and Theorem~\ref{thm:analytic} constructs its normal analytic structure in arbitrary codimension. Reiffen's Definition~2.13 also equips the leaf space with the sheaf of functions whose pullbacks are holomorphic, as in the identity $\mathcal O_Q=q_*\mathcal O_M$ above.
+
+      \section{Separatrices, holonomy, and singularities of the quotient}\label{sec:singularities}
+      For this section we will describe the quotient leafpace at the separatrices. One of the main components of this sectio is the Chevalley--Shephard--Todd theorem which describes the analytic structure of quotients of complex vector spaces by finite pseudoreflection groups.A \emph{complex pseudoreflection} is a nonidentity linear transformation fixing a hyperplane pointwise. The trivial group is regarded as generated by the empty set.
+
+      The Chevally--Shephard--Todd theorem stablishes the analytic ringed structure of a quotient by a finite pseudoreflection group $G\subset\mathrm{GL}(V)$ for $V$ a complex finite dimensional vector space. The theorem is divided in two parts; the fist stablishes that the algebra of $G$--invariant polynomials $\co[V]^G$ is a polynomial algebra if and only if $G$ is a complex pseudoreflection group compare with \cite{Chevalley}.
+      The invariant polynomial algebra is the subalgebra of the symmetric algebra $\co[V]=\bigoplus_{m\in\nat} V^{*\otimes m}/S,\quad S=\langle x\otimes y-y\otimes x\rangle$, of invariant polynomials under the $G$ action
+      \[
+        \co[V]^G:=\{f\in\co[V]\,|\,g\cdot f=f\,\forall\, g\in G\}.
+      \]
+      The second part of the Chevalley--Shephard--Todd theorem stablishes the local structure of a quotient under an irreducible representation of $G$ as an algebraic variety
+      \begin{theorem}[Chevalley--Shephard--Todd part II]
+        Let $G\subset\mathrm{GL}(V)$ be a complex pseudoreflection group with $\co[V]^G=\co[f_1,\dots,f_n]$ with $d_j=\deg f_j$, then
+        \begin{enumerate}
+          \item $\co[V]$ is a free graded $\co[V]^G$--module of rank $|G|$.
+          \item For every irreducible representation $\rho$, $\hom_G(\rho,\co[V])$ is a free $\co[V]^G$--module of rank $\dim\rho$.
+          \item The coinvariant algebra $R_0=\co[V]/(f_1,\dots,f_n)$ is isomorphic as a $G$--representation to the regular representation $\co[G]$. In particular $\dim R_0=|G|$ and
+                \[
+                \prod^n_{j=1} d_j=|G|.
+                \]
+          \item The Hilbert polynomial of $R_0$ is
+                \[
+                H(R_0,q)=\prod_{j=1}^n[d_j]_q
+                \]
+                where $[d]_q=1+q+q^2+\dots+q^{d-1}$.
+        \end{enumerate}
+      \end{theorem}
+      Here the regular representation is the space of funtions $f:G\to\co$ and the $G$--action by translation. Note there that for any polynopmial fucntion, averaging with all the translations by elements of $G$ is  an invariant fucntion, this will be an important part of the local holonomy quotient.
+      
+      Back at our setting. Write $r=n-k$ and $B=q(\sig)$, $B$ is finite since $\sig$ has finitely many connected components, this will contain the singular set for the quotient. The inverse image $q^{-1}(B)$ equals $\sig$ and the points of $B$ correspond to classes meeting $S$.
+
+      \begin{theorem}[Local holonomy quotient]\label{prop:holonomy}
+      For a compact regular leaf $L\subset M\setminus\sig$, let $H_L$ denote its effective finite holonomy group acting on a transverse germ $(\co^r,0)$. Then
+      \[
+      (Q,q(L))\simeq(\co^r/H_L,0).
+      \]
+      The action of $H_L$ is holomorphically conjugate to its derivative representation \hbox{$\rho:H_L\to\operatorname{GL}(r,\co)$}, where $\rho(h)=D_0h$.
+      \end{theorem}
+      \begin{proof}
+      Step~1 of the proof of Theorem~\ref{thm:analytic} gives the transverse quotient germ. Its analytic structure agrees with that of $Q$: both have the sheaf of holomorphic functions whose pullbacks are holomorphic and constant on the leaves.
+
+      Choose transverse coordinates centered at the fixed point and define the holomorphic germ
+      \[
+      F(z)=\frac{1}{|H_L|}\sum_{h\in H_L}\rho(h)^{-1}h(z).
+      \]
+      Each summand has derivative $I$ at the origin, so $D_0F=I$. For $g\in H_L$, reindexing the sum by $u=hg$ gives
+      \[
+      F(g(z))
+      =\frac{1}{|H_L|}\sum_{u\in H_L}\rho(g)\rho(u)^{-1}u(z)
+      =\rho(g)F(z).
+      \]
+      The holomorphic inverse function theorem makes $F$ a local change of coordinates conjugating the action to $\rho$. Since the original action is effective, this identity also shows that $\rho$ is faithful.
+      \end{proof}
+
+
+      \begin{cor}[Smoothness criterion]\label{cor:holonomy-smoothness}
+      Identify $H_L$ with its derivative representation. The quotient $Q$ is smooth at $q(L)$ if and only if $H_L$ is generated by complex pseudoreflections. Consequently,
+      \[
+      \Sing Q\setminus B
+      =\{q(L):L\subset M\setminus\sig,\
+      H_L\text{ is not generated by pseudoreflections}\}.
+      \]
+      \end{cor}
+
+      \begin{proof}
+      By Proposition~\ref{prop:holonomy}, the germ at $q(L)$ is the quotient of $(\co^r,0)$ by the finite linear group $H_L$. The local smoothness form of the Chevalley--Shephard--Todd theorem states that this quotient germ is smooth exactly when the group is generated by complex pseudoreflections \cite{Chevalley,ST}. Its equivalent invariant-polynomial formulation states that $\co[z_1,\ldots,z_r]^{H_L}$ is a polynomial algebra exactly for such groups as stablished \cite{Chevalley,ST}. Applying the local criterion at each leaf gives the displayed equality.
+      \end{proof}
+
+      The finite holonomy charts define a complex orbifold structure on $Q\setminus B$. Its isotropy groups are the effective holonomy groups of the leaves. Nontrivial isotropy can occur at a smooth point of the underlying analytic space. An extension across $B$ requires compatible finite-group uniformizing charts at its points.
+
+      Thus, if every compact regular leaf outside $\sig$ has trivial holonomy, or more generally holonomy generated by pseudoreflections, then
+      \[
+      \Sing Q\subset B.
+      \]
+      Even with this additional assumption equality need not hold. In complex codimension one $r=1$, normality implies that $Q$ is a compact Riemann surface, so $\Sing Q$ is empty regardless of the presence of separatrices.
+
+      \begin{example}[A singular quotient without separatrices]\label{ex:holonomy}
+      Let $E$ be an elliptic curve, let $\tau\in E$ be a nonzero point of order two, and let $A$ be an abelian surface. The involution
+      \[
+      \iota:E\times A\longrightarrow E\times A,
+      \qquad(e,a)\longmapsto(e+\tau,-a)
+      \]
+      acts freely, because translation by $\tau$ has no fixed point on $E$. Therefore $M=(E\times A)/\langle\iota\rangle$ is a smooth compact K\"ahler threefold and we can choose the K\"ahler form to be invariant by $\iota$. The product foliation in the $E$ direction descends to a nonsingular holomorphic foliation of rank one. In particular, $S=\sig=\varnothing$.
+
+      Write $A[2]=\{a\in A:2a=0\}$ for the two-torsion subgroup. For $a\notin A[2]$, the leaf associated with $\{a,-a\}$ is an elliptic curve isomorphic to $E$, with area $\Vol(E)$. For $a\in A[2]$, its area is $\Vol(E)/2$, since the leaf is $E/\langle\tau\rangle$. Hence the leaf areas are uniformly bounded and all three hypotheses hold.
+
+      The leaf quotient is $Q=A/\{\pm1\}$. At each of the sixteen points of $A[2]$, the transverse holonomy is $\{\pm I\}\subset\operatorname{GL}(2,\co)$. Its nonidentity element is not a pseudoreflection. The local invariant coordinates
+      \[
+      u=z_1^2,\qquad v=z_1z_2,\qquad w=z_2^2
+      \]
+      satisfy $uw=v^2$, an ordinary double point. Thus $Q$ has sixteen singular points, although the foliation has no singularities and no separatrices.
+      \end{example}
+
+      The blown-up fibration in Section~7 has $\sig=C\cup E$ and smooth quotient $\cp^1$. Thus neither inclusion between $\Sing Q$ and $q(\sig)$ holds in general.
+
+      \subsubsection{First integrals on saturated neighborhoods}
+
+      For a point $b\in Q$ in Theorem~\ref{thm:analytic}, choose an analytic neighborhood $V$ admitting a holomorphic embedding $\iota:V\hookrightarrow\co^N$. The components of
+      \[
+      \iota\circ q:q^{-1}(V)\longrightarrow\co^N
+      \]
+      are holomorphic functions constant on the regular leaves and separating the complete equivalence classes in $q^{-1}(V)$. They give a system of first integrals on a saturated neighborhood of the entire fiber $q^{-1}(b)$. At smooth points of $Q$ one can take $N=p$; at singular points an embedding generally requires more coordinates and equations among them. Every global holomorphic function on $M$ is constant, since $M$ is compact and connected.
+
+      \section{The local theorem and codimension one}
+      As explainded at the begining od this chapter, the local Alexander--Verjovsky theorem \cite{A-V} concerns a $k$-dimensional foliation near an isolated singularity, with uniformly bounded leaf volumes. For the analytic quotient conclusion it also assumes finite $\hsheaf^{2k}$-measure of the full separatrix set. The quotient identifies the whole separatrix set to one point. Its initial proposition permits a nonisolated singular set of dimension less than $k$.
+
+      The proof of Lemma~\ref{lem:closures} also applies locally, across an arbitrary analytic singular set. The local closure is analytic, although it need not be compact.
+
+      \begin{prop}\label{prop:MM}  
+        Let $\mathfrak{F}$ be a germ of a codimension-one holomorphic foliation at $0\in\con$, represented on a neighborhood $U$, with singular set of codimension at least two. Put $k=n-1$. Suppose each regular leaf in $U$ has finite $2k$-volume, and the union
+        \[
+          \sig_0=\bigcup_{0\in\overline L^{\,U}}\overline L^{\,U}
+        \]
+        has finite $\hsheaf^{2k}$-measure near $0$. Then $\mathfrak{F}$ admits a nonconstant holomorphic first integral near $0$.
+      \end{prop}
+
+  \begin{proof}
+  Finite volume implies closedness of leaves off the singular set and analyticity of their closures by the local version of Lemma~\ref{lem:closures}. Choose a ball $\overline{B_r}\subset U$ centered at $0$ on which $\sig_0$ has finite measure. Distinct leaf closures are disjoint off the singular set. Since $\dim S\leq n-2<k$, their intersections have zero $2k$-measure.
+
+  Each leaf adhering to $0$ contributes a positive measure subset of $\Sigma_0\cap B_r$. A finite measure set contains at most countably many pairwise disjoint positive measure measurable subsets. For example, those having measure at least $1/m$ are finite for each $m$, and their union over $m$ includes every positive measure member. Thus at most countably many leaves adhere to $0$.
+
+  Theorem B of Mattei--Moussu \cite[p.~473]{MM} applies in $\con$: an integrable holomorphic one-form admits a nonconstant holomorphic first integral if its leaves are closed outside the singular set and at most countably many leaves adhere to the origin. The singular set may be nonisolated.
+  \end{proof}
+
+  The local volume monotonicity inequality gives a finite bound on the number of these leaves. Each pure $k$-dimensional analytic leaf closure through $0$ satisfies
+  \[
+  \Vol_{2k}(\overline L^{\,U}\cap B_r)\geq \frac{\pi^k}{k!}r^{2k}
+  \]
+  for Euclidean volume. Additivity off the measure-zero singular set then bounds the number of such leaves by the total volume of $\Sigma_0\cap B_r$ divided by this lower bound.
+
+  For a nonconstant holomorphic first integral $f$ on a connected neighborhood, the quotient by the full fibers of $f$ is Hausdorff: $f$ is open and induces a homeomorphism from that quotient onto its image in $\co$. In this quotient, regular components of the same singular fiber are identified.
+
+
+        
 \chapter{Currents and Lelong numbers}
-\noindent From now, the focus will be on \emph{\bf integration currents} which are dual objects to \emph{differential forms} via integration, these objects encode geometric information such as volume of subvarieties and topologial/homological information as they encode the dual homological theory to DeRham cohomology, moreover its possible to calculate an equivalent  to intersection numbers, known as \emph{Lelong numbers}. Lelong showed that the volumes of analytic subsets and the \emph{\bf mass} of their integration currents are directly related to the analytic structure in the same way Bishop showed it for volumes, futhermore the notion of Lelong numbers and the Lelong sublevel sets will be very useful for some applications to foliations. Quoting from Lelong's 1969 article, \emph{Propiétés métriques des ensembles analytiques complexes}  
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\rightmark}
+\fancyhead[RO]{\leftmark}
+\fancyfoot[C]{\thepage}
+\noindent From now, the focus will be on so-called \emph{tracendental methods} of complex analytic geometry insetad of \emph{algebraic} which has been the focus of this thesis so far. With special emphasis here I develop much of the necessary theory of \emph{\bf integration currents}. These are dual objects to \emph{differential forms} via integration, these objects encode geometric information such as volume of subvarieties. Pierre Lelong showed that the volumes of analytic subsets and the \emph{\bf mass} of their integration currents are directly related to the analytic structure in the same way Bishop showed it for volumes. Futhermore the notion of Lelong numbers and the Lelong sublevel sets will be very useful for some applications to foliations. Quoting from Lelong's 1969 article, \emph{Propiétés métriques des ensembles analytiques complexes}  
+
 \begin{quote}
 The notion of "area" of complex analytic sets is now clearly established. It derives from the existence of the integral of a differential form over such a set. This definition is the basis of a method for studying the metric properties of complex analytic sets. In turn, in the study of these, a particular class of linear operators appears: currents or generalized differential forms, which are at once positive and closed. In more abstract terms, one seeks a functor from the category of complex analytic sets to the category of such currents. For the search of this functor, it seems that a new and effective viewpoint is provided by the theorems of the extension of analytic sets such as the Remmert-Stein theorem and the proof of W. Stoll's theorem, proved by E. Bishop. On the other hand, a closed family of analytic sets is a normal family, which is compared with P. Montel's classical theorem for holomorphic functions.
 \end{quote}
 
 \noindent Here I will expose some of the results form Lelong and also general results of currents that will be useful in the next chapter about the generalization of the previous results to the singular setting. 
 
-Let $X$ be a pure dimension $k$ analytic subset defined in a domain $U\subset\mathbb{C}^n$, and $\om^{(k,k)}_c(U)$ the space of differential forms with $C^{\infty}$ coefficients of compact support of type $(k,k)$, then integration on $X$ defines the following linear operator $\tau:\om^{(k,k)}_c(U)\to\co$
+Let $X$ be a pure dimension $k$ analytic subset defined in a domain $U\subset\con$, and $\om^{(k,k)}_c(U)$ the space of differential forms with $\csheaf^{\infty}$ coefficients of compact support of type $(k,k)$, then integration on $X$ defines the following linear operator $T:\om^{(k,k)}_c(U)\to\co$
 
 \begin{equation}\label{integration-current}
-    \tau(\phi)=\int_{X}\phi,\quad\phi\in\om^{(k,k)}_c(U).
+    T(\phi)=\int_{X}\phi,\quad\phi\in\om^{(k,k)}_c(U).
 \end{equation}
 
-Now, given an analytic set $X$, the analytic set of regular points of $X$ is $X_{reg}:=X\setminus \sig(X)\subset U':=U\setminus \sig(X)$. The set $U'$ is said to be the open subset of regular points of $U$, then the problem of finding $\tau(\phi)$ is the problem of extending the operator
+Now, given an analytic set $X$, the analytic set of regular points of $X$ is $X_{reg}:=X\setminus \sig(X)\subset U':=U\setminus \sig(X)$. The set $U'$ is said to be the open subset of regular points of $U$, then the problem of finding $T(\phi)$ is the problem of extending the operator
 \[
-    \tau_0(\phi)=\int_{X_{reg}}\phi
+    T_0(\phi)=\int_{X_{reg}}\phi
 \]
 from the space $\om^{(k,k)}_c(U')$ (where it is well-defined in the classical sense) to $\om^{(k,k)}_c(U)$. This is a way to reformulate in terms of \emph{integration currents} the problem that Bishop tackled and solved. More generally, the space of currents is the dual space of differential forms which is why they are also know as \emph{generalized differential forms} or differential form with coefficients that are generalized functions. Here the term ``generalized function'' refers to what is more formally refered by the annoingly overused term ``distributions'', which are the continuos linear functionals of $\csheaf^{\infty}(U)$ for any open set $U\subset\re^n$. More formally, for any $U\subset\re^n$ open set and $Y$ a Banach space, lets denote the vector space of infinitely differentiable functions as $\csheaf^{\infty}(U,Y)$, now, this space is endorsed with a locally convex, translation invariant Hausdorff topology defined by the family of seminorms $\{\rho^{m}_K\}_{m\in\nat}$, where $K\subset U$ is a compact subset and $\rho$ is defined by
 \[
-  \rho^{m}(\phi)_K=\sup\{\|\mathrm{D}^j\phi\|\,|\,j\in\{0,\dots,m\},\,x\in K\}.
+  \rho^{m}(\phi)_K=\sup\{\|\mathrm{D}^j\phi\|\,|\,j\in\{0,\dots,m\},\,x\in K\}
 \]
 Where $\|\mathrm{D}^j\phi(x)\|$ is the punctual norm of $j$'th derivative of $\phi$ as a \emph{linear operator} at $x\in U$. Now the space $\csheaf^{\infty}_c(U,Y)$ of differentiable functions with \emph{compact support} on $U$ with values in $Y$ has same topology, and by local convexity it has enough linear functionals,
 \begin{definition}\label{distribution}
@@ -1367,86 +1771,116 @@ Where $\|\mathrm{D}^j\phi(x)\|$ is the punctual norm of $j$'th derivative of $\p
   \end{equation}
   where $\dsheaf(U,Y)$ is endowed with the {\bf weak topology}.  
 \end{definition}
-Now, the space of currents will be a space of distributions of certain type $Y$ and of these so called currents, the interesting ones for the purposes of this work will be the currents than can be written as an integration as in \ref{integration-current}. There is lot of work about this topic for distribution in general see \cite{federer}, in our case we will work in the spaces
+We want to identify the currents than can be written as an integration as in \ref{integration-current}. There is lot of work about this topic for distribution in general see \cite{Federer}, in our case we will work in the spaces
 \begin{equation}
-\dsheaf^{k}(U):=\dsheaf(U,\bigwedge^k\re^n)\quad\text{and}\quad\dsheaf_{\co}^{k}(U):=\dsheaf(U,\bigwedge^k\re^n)\otimes_{\re}\co
+\dsheaf_{k}(U):=\dsheaf(U,\bigwedge^k\re^n)\quad\text{and}\quad\dsheaf_{k}(U)_{\co}:=\dsheaf(U,\bigwedge^k\re^n)\otimes_{\re}\co
 \end{equation}
-for real al complex valued currents respectively, these are called the spaces of $k$ {\bf\emph{dimensional currents}}. For complex currents there is the usual decompostion into what are called $(p,q)$-currents analogous to the decompostion of $(p,q)$-forms
+for real al complex valued currents respectively, however the notation distinwishing the real and complex currents will be mostly ignored. These speces are called the spaces of $k$ {\bf\emph{dimensional currents}}. For a manifold $M$, the set of $k$-currents is defined as $\dsheaf_{k}(M)=\bigcup_{\alpha\in\Lambda}\dsheaf_{k}(U_{\alpha})$ where $\{(\varphi_{\alpha},U_{\alpha})\}$ is an atlas for $M$.
+For complex currents there is the usual decompostion into what are called $(p,q)$-currents analogous to the decompostion of $(p,q)$-forms
 \[
-  \dsheaf_{\co}^{k}(U)=\dsheaf(U,\bigwedge^k\re^n)\otimes_{\re}\co=\bigoplus_{p+q=k}\dsheaf^{(p,q)}(U)
+  \dsheaf_{k}(U)_{\co}=\dsheaf(U,\bigwedge^k\re^n)\otimes_{\re}\co=\bigoplus_{p+q=k}\dsheaf_{(p,q)}(U)
 \]
-Where the space of currents of bidegree $(p,q)$ on $U$ are denoted $\dsheaf^{(p,q)}(U)$, usually we will work with currents on $\dsheaf^{(k,k)}(U)$
-The space of currents can be described as the space of expressions of the type
+Where the space of currents of type $(p,q)$ on $U$ are denoted $\dsheaf_{(p,q)}(U)$, the integration currents for complex analytic sets and complex submanifolds are in the spaces $\dsheaf_{(k,k)}(U)$, which in complex coordinates can be described as the space of expressions of the type
 \begin{equation}
-    \tau=\sum_{i_1,\dots i_{n-k},j_1,\dots j_{n-k}}\tau_{i_1\dots i_{n-k}j_1\dots j_{n-k}} dz_{i_1}\wedge\dots\wedge dz_{i_{n-k}}\wedge d\overline{z}_{j_1}\wedge\dots\wedge d\overline{z}_{j_{n-k}}.
+    T=\sum_{i_1,\dots i_{n-k},j_1,\dots j_{n-k}}T_{i_1\dots i_{n-k}j_1\dots j_{n-k}} dz_{i_1}\wedge\dots\wedge dz_{i_{n-k}}\wedge d\overline{z}_{j_1}\wedge\dots\wedge d\overline{z}_{j_{n-k}}.
 \end{equation}
-Usually these espressions can be shortened by setting $I=\{i_1,\dots,i_{n-k}\}$ and $J=\{j_1,\dots,j_{n-k}\}$, each $\tau_{I,J}$ is a linear functional on the space of $\csheaf^{\infty}(U)$ in this thesis the name ``current'' or ``integration current'' will mostly be used. Moreover the space of currents can be thought of as the dual space of smooth differential forms of bidegree $(n-p,n-q)$ with compact support, meaning $\dsheaf^{(p,q)}(U)=\om_c^{(p,q)}(U)^*$, clearly the duality pairing is given by
+Here each $T_{I,J}$ is a linear functional on the space of $\csheaf^{\infty}(U)$ also known as distribution or \emph{generalized function} on $U$, locally any complex current has this form see \cite{Demailly}. Usually these expressions can be shortened by setting $I=\{i_1,\dots,i_{n-k}\}$ and $J=\{j_1,\dots,j_{n-k}\}$, where one writes
 \begin{equation}
-  \langle\sigma,\tau\rangle=\int_U\sigma\wedge\tau,\quad\sigma\in\om_c^{(p,q)}(U),\tau\in\dsheaf^{(p,q)}(U).
+    T=\sum_{I,J}T_{I,J}\,dz_{I}\wedge d\overline{z}_{J}.
 \end{equation}
 
-From the previous definition, the space of $(p,q)$-currents is the dual space of the \emph{\bf Fréchet Space} of smooth $(n-p,n-p)$-forms where $(n-p,n-q)$ is called the bidimension of a current. This is the approach that I will use throughout this thesis where for every analytic set $A\subset X$ there is an association
+\section{Some basic properties of currents}
+\noindent Here is a somewhat comprehensive account of propositions and definitions for currents that will be used throughout the rest of this thesis, they can be found in a standard geometric measure theory book like \cite{Federer} and in articles like \cite{Lelong1}, \cite{Lelong2}, \cite{Demailly}, \cite{Dem} and \cite{King}.
+
+The space of currents is a dual space of the \emph{\bf Fréchet Space} of smooth compacty supported differental forms, the pairing between forms and currets is denoted as $\langle\phi, T\rangle$, as an extension of the paining defined by \emph{Poincaré duality} where for any $\psi\in\om^{(n-p,n-q)}_c(M)$ there is a current $T_{\psi}$ with
+\begin{equation}
+  \langle\phi,T_{\psi}\rangle=\int_M\phi\wedge\psi,\quad\phi\in\om_c^{(p,q)}(M).
+\end{equation}
+This defines a mapping $\psi\mapsto T_{\psi}$ which is \emph{injective} and with a small abuse of noation we will commonly identify $\psi$ with its current image $T_{\psi}$.
+\begin{definition}
+  The {\bf support of a current} $T$ is the smallest closed subset $A\subset M$ such that $\langle T,\phi\rangle=0$ for all $\phi\in\om_c^{n-k}(M\setminus A)$.
+\end{definition}
+The most important type of currents for this work are called \emph{integration current} defined for sets $A\subset X$ (and in particular analytic sets) as
 \[
-  \tau=\tau[A]\quad\text{with}\quad\langle\tau[A],\psi\rangle=\int_A\psi\quad\psi\in\om_C(X_{reg})^{(n-p,n-p)}
+  T=T[A]\quad\text{with}\quad\langle T[A],\psi\rangle=\int_A\psi\quad\psi\in\om_c(X_{reg})^{(n-p,n-p)}
 \]
-These types of currents will be called an \emph{integration current} and I will soon show their properties which relate to the analytic structure of the underlying set à la Bishop.  
-\subsection{Positive Currents and Closed Positive Currents}
-\noindent Formally, integration currents are ``linear funcionals'', however geometrically are closer to volume forms of submanifolds, moreover, if $\tau_n$ denotes the invariant or "volume element" form on $\con$, that is $\tau_n=\omega^n/n!$, where
+I will soon show their properties which relate to the analytic structure of the underlying set à la Bishop.
+
+Formally, integration currents are ``linear funcionals'', however geometrically are closer to volume forms of submanifolds, moreover, if $T_n$ denotes the invariant or "volume element" form on $\con$, that is $T_n=\omega^n/n!$, where
 \begin{equation}
     \omega=\frac{i}{2}\sum_{j=1}^n dz_j\wedge d\overline{z}_j,
 \end{equation}
-the Kähler form on $\mathbb{C}^n$. The mapping $\tau_{I,J}\mapsto T_{I,J}:=\tau_{I,J}\,\tau_n$ canonically associates the coefficients of an integration current $\tau$ with generalized functions, here will be denoted as $T_{I,J}$. On the other hand, given a linear subspace $L^k$ of $\con$, it is possible to canonically associate a differential form $\omega(L^k)$ as follows; first, let $\co^k\hookrightarrow \co^n$, where $Z=(Z_k,Z_{n-k})\in\con$, and $Z_k\in\co^k$, then, one can use the description of $k$-dimensional complex vector space $L^k$, as
-\[
-    L^k=\{(z_1,\dots,z_n)\in\con\,|\,z_{\alpha}=\sum_{\beta=1}^k a_{\alpha,\beta}z_\beta,\quad \alpha\in\{1,\dots, n\},\,\, a_{\alpha,\beta}\in\co\},
-\]
- where the numbers $(a_{\alpha,\beta})_{\alpha,\beta=1}^{n,k}$ forms a matrix that extends to an element of the unitary group. Lastly define the following $(k,k)$ form
-\[
-    \tau(L^k):=\left(\frac{i}{2}\right)^k(-1)^{k(k-1)/2}\sum_{\Lambda,\overline{\Lambda}} \nu(\Lambda)\nu(\overline{\Lambda})dz_{\Lambda}\wedge d\overline{z}_{\overline{\Lambda}}.
-\]
-Where $\nu(\Lambda)=\|(a_{\lambda_1},\dots,a_{\lambda_k})\|$, also, $\Lambda$ and $\overline{\Lambda}$ are multiindices i.e. increasing sequences of elements in $\{1,\dots,n\}$ with length $k$. Thus it can be verified that $L\mapsto\omega(L^k)$ is an injective mapping from the Grassmannian $Gr(\con,k)$ of complex subspaces of complex dimension $k$ into the space of $(k,k)$ differential forms. It can be verified that $\omega(L^k)^{*}=\omega(L^{n-k})$ where $L^{n-k}$ is the orthogonal complement of $L^k$. Following Lelong's definition and notation for \emph{positive currents}
-\begin{definition}\label{positive}
-  A current $\tau$ of type $(k,k)$ with $0\leq k\leq n$ is positive if, for every subspace $L^{n-k}\subset\con$ of codimension $k$, the $(n,n)$-current defined as
-  \[
-    \sigma(\tau,L^{n-k})=\tau\wedge\omega(L^{n-k}),
-  \]
-  is a positive distribution (functional), this ensures that $\sigma(\tau,L^{n-k})$ is a positive measure.
-\end{definition}
-\noindent Here is a somewhat comprehensive account of propositions and definitions for positive currents that will be used throughout the rest of this thesis, they can be found in any geometric measure theory book, see \cite{federer}
-\begin{theorem}
-  The application $\tau\mapsto\sigma(\tau,L^{n-k})$ is injective and on the complex Grassmannian, also for any given point, $L_{0}\in Gr(\con,n-k)$, there exists a neighborhood of this point where it is possible to find points $L_s,\quad s\in\{1,\dots,{n\choose k}^2\}$, such that the coefficients of $\sigma_\tau=\sigma(\tau,L_0)$ are expressed as linear combinations of $\sigma_s=\sigma(\tau,L_s)$.
-\end{theorem}
-A system that satisfies the conditions in the previous theorem is called \emph{regular} for the similarities with \emph{regular coordinates}. As a consequence of the previous result ther is the following corollary
-\begin{cor}
-For a positive current $\tau$, the associated coefficients $\tau_{I,J}$ are complex measures, so $\tau$ extends to the space $\csheaf^0\om^{(k,k)}(U)$ of differential forms of type $(k,k)$ with continuous coefficients in $U$.
-\end{cor}
-Let $\dsheaf_{+}^{k}$ be the cone of positive currents of type $(k,k)$ (The set of positive currents is closed under multiplication by a positive constant). Let $\csheaf^0\dsheaf^{k}_{+}$ be the cone of positive currents that are representable by forms with continuous coefficients, positive currents of type $(k,k)$ are said to be of degree $k$ or of dimension $n-p=k$. If $\tau\in \dsheaf^{p}_{+}$ and $\phi\in\csheaf^0\dsheaf^{1}_+$, then $\tau_1=\tau\wedge\phi\in\dsheaf^{1}_{+}$. In particular the forms $\omega_n$, $\omega^{k}_n$ and $\omega(L^k)$ are positive, as is $i\dd\varphi$ if $\varphi$ is a plurisubharmonic function, for example, if $\tau\in\dsheaf^{n-k}_{+}$ is a positive current of degree $n-k$, then
-    \begin{equation}
-        \sigma=\frac{1}{k!}(\tau\wedge\omega_n^{k})
-        \quad\text{and}\quad
-        \nu=\frac{1}{\pi^k}(\tau\wedge\left(\frac{i}{2}\dd\log\| z-\zeta\|\right)^{k}),
-    \end{equation}
-    are positive measures, where the right-hand side of $\nu$ is the metric of the projective space at the point $\zeta$, normally denoted $\omega_{FS}$.
-    \subsection{Mass and norms}
-    Now, for a differential form $\phi$ there is the \emph{\bf co-mass}
+is he Kähler form on $\con$, then the evaluation $T_n(\phi)$ is just the integration of the $0$-form (function) $\phi$ with respect volume measure.
 
-
-    For \emph{currents} there is the equivalent to the operator norm on $\dsheaf^k_{+}$ which will be called the \emph{\bf mass}
-\begin{definition}[Mass of a current]
-  For an an open set $\om\con$, the {\bf mass} of a current $\tau$ in $\om$ is defined as 
-    \[
-        \|\tau\|_U=\sup\{|\tau(\phi)|\,\vert\,\phi\in \om^{(k,k)}(U),\,\,\Vert\phi\Vert=1\}.
-    \]
-    Moreover $\| \tau\|_U=\sup\{\| \tau\wedge\omega(L^{k})\|_U\,|\,L^{k}\text{ in a regular system}\}$
-    \[
-        \mathrm{M}(T)=\sup\{\|T(\phi)\|\,|\,\phi\in\om\}=\int_{\om}|T|,
-    \]
-\end{definition}
-    \begin{definition}
-    $\tau$ is said to be \emph{\bf closed} if its closed under the exterior derivative if the following way
-    \begin{equation}\label{closed}
-        d\tau(\phi):=\tau(d\phi)=0\quad\forall\phi\in\om^{*}(U),
+The space of currents is a space of linear funtionals of differential forms, its natutal to consider which operations can be extended to currents, for example the \emph{wedge product with a differential form}. For $T\in\dsheaf_q(M)$ and $\phi\in\om^{p}(M)$, the wedge product $T\wedge\phi\in\dsheaf_{q+p}(M)$ is defined by
+\[
+  \langle T\wedge\phi,\psi\rangle:=\langle T,\phi\wedge\psi\rangle\quad\psi\in\om_c^{n-(q+p)}(M)
+\]
+This defines a \emph{current} since $\psi\mapsto\phi\wedge\psi$ is continuous for fixed $\phi$ in the prescribed topology for differential forms. For the exterior derivative, the definition is similar; for $T\in\dsheaf_k(M)$, then the exterior derivative is a current $dT\in\dsheaf_{k+1}(M)$, defined for $\psi\in\om^{n-k-1}$ as
+\[
+ \langle dT,\psi\rangle=(-1)^{k+1}\langle T,d\psi\rangle 
+\]
+Note that since a $k$-current acts on $\om_c^{n-k}(M)$, then $dT$ being a $k+1$-current then acts on $\om_c^{n-k-1}(M)$. The continuity of $dT$ as a linerar functional follows from the fact that $d:\om_c^{n-k-1}(U)\to\om_c^{n-k}$ is continuous with the prescribed topology for $U\subset M$ chart. Similarly for currents in complex spaces there is the operators $\partial$ and $\overline{\partial}$. Also, stokes theorem implies that for $\phi\in\om^{k}(M)$ and $\psi\in\om_c^{n-k-1}(M)$, then
+\[
+  \int_Md(\phi\wedge\psi)=\int_Md\phi\wedge\psi+(-1)^{q}\phi\wedge\psi=0.
+\]
+Therefore for the previously defined associated current of a differential form one has $dT_{\psi}=T_{d\psi}$. Similarly, for a compact analytic $k$-dimenional subvariety $X\subset M$ and is associated integration current, Stoke's theorem implies $dT[X]=(-1)^{n-k+1}T[\partial X]$.
+\begin{definition}
+    A current $T$ is said to be \emph{\bf closed} if its closed under the exterior derivative i.e
+\begin{equation}\label{closed}
+        \langle dT,\phi\rangle=dT(\phi)=T(d\phi)=0\quad\forall\phi\in\om^{n-k}(U),
       \end{equation}
     \end{definition}
+    
+Now, for a differential form $\phi$ there is the \emph{\bf co-mass}, which is the \emph{operator norm} usually defined in functional analysis as the norm of an operator. For currents, there is the equivalent and predictable is called the \emph{\bf mass}.
+\begin{definition}[Mass of a current]
+  For an an open set $\om\subset\con$, the {\bf comass} of  a differential $k$-form $\phi$ is defined as
+  \[
+  \|\phi\|_U=\sup\{|\phi(\xi)|\,:\,\phi\in \om^{(k,k)}(U),\xi=(\xi_1,\dots,\xi_k),\xi_j\in\con,\,\|\xi_j\|\leq1\}.
+  \]
+    Dually, for a $(n-k,n-k)$ current $T$, the mass is defined as 
+    \[
+        \mathrm{M}(T)=\sup\{\|\langle T,\phi\rangle\|\,:\,\phi\in\om^{(k,k)}(U),\|\phi\|_U\leq 1\}.
+    \]
+\end{definition}
+
+
+\section{Positive Currents and Closed Positive Currents}
+\noindent We have seen that for every analytic subvariety $X$ of pure dimension $k$ of a complex manifold $M$ there is a current defined by integrating over said analytic subset, such currents are \emph{positive} and closed. Closed currents have some nice extension theorems like Skoda-El Mir and together with positivity they measure analogues to multiplicites and intersection numbers, the so called ``Lelong numbers''. Originaly defined by P. Lelong in 1957, positive currents have become an important tool for the study of global geometric problems as well for local considerations, following the exposition of Lelong let us consider the following:
+
+Given a linear subspace $L^k$ of $\con$, it is possible to canonically associate a differential form $\omega(L^k)$ as follows; first, let $\co^k\hookrightarrow \co^n$, where $Z=(Z_k,Z_{n-k})\in\con$, and $Z_k\in\co^k$, then, we write the $k$-dimensional complex vector space $L^k$, as
+\[
+    L^k=\{Z=(z_1,\dots,z_n)\in\con\,|\,z_{\lambda}=\sum_{\mu=1}^k a_{\lambda,\mu}z_\mu,\quad \lambda\in\{1,\dots, n\},\,\, a_{\lambda,\mu}\in\co\},
+\]
+ where the numbers $(a_{\lambda,\mu})_{\lambda,\mu=1}^{n,k}$ forms a matrix that extends to an element of the unitary group $U(n)$, geometrically, $L^k$ is simply a rotation of the cannonical $k$-dimensional complex space $\{Z_{n-k}=0\}$. With this define the $(k,k)$ form;
+\[
+    \tau(L^k):=\left(\frac{i}{2}\right)^k(-1)^{k(k-1)/2}\sum_{|I|=|J|=k} \alpha(I)\alpha(J)dz_{I}\wedge d\overline{z}_{J}.
+\]
+Where $\alpha(I)=\|(a_{\lambda_1},\dots,a_{\lambda_k})\|$, $\lambda_i\in I$, and $I$, $J$  are multi-indices of length $k$. Therefore $L\mapsto\tau(L^k)$ is an injective mapping from the Grassmannian $Gr(\con,k)$ of complex subspaces of complex dimension $k$ into the space of $(k,k)$ differential forms. It can be verified that $\tau(L^k)^{*}=\tau(L^{n-k})$ where $L^{n-k}$ is the orthogonal complement of $L^k$. 
+\begin{definition}[Positive current]\label{positive}
+  A current $T$ of type $(k,k)$ with $0\leq k\leq n$ is positive if, for every subspace $L^{n-k}\subset\con$ of codimension $k$, the complex measure defined as
+  \[
+    \sigma(T,L^{n-k})=T\wedge\tau(L^{n-k}),
+  \]
+  is a positive measure.
+\end{definition}
+Note that this implies that the evaluation $\langle T, \phi\rangle\geq0$ for any positive $k$-form $\phi$. Here, I note that $(n,n)$-currents are actually complex measures --i.e. the can be represented as complex linear combination of measures--. The following result is an equivalent notion of positive $(n,n)$-current $\Theta$
+\begin{theorem}
+  The application $T\mapsto\sigma(T,L^{n-k})$ is injective on the complex Grassmannian, also, for any given point, $L_{0}\in Gr(\con,n-k)$, there exists a neighborhood of this point such that its possible to find points $L_s\in Gr(\con,n-k)\quad s\in\{1,\dots,{n\choose k}^2\}$, such that the coefficients of $\sigma_T=\sigma(T,L_0)$ are linear combinations of the coefficients of $\sigma_s=\sigma(T,L_s)$.
+\end{theorem}
+\begin{definition}
+  A system that satisfies the conditions in the previous theorem is called \emph{regular} for the similarities with \bf{regular coordinates}.
+\end{definition}
+\begin{cor}
+For a positive current $T$, the associated coefficients $T_{I,J}$ are complex measures, so $T$ extends to the space $\csheaf^0\om^{(k,k)}(U)$ of differential forms of type $(k,k)$ with continuous coefficients in $U$.
+\end{cor}
+Let $\dsheaf^{+}_{k}$ be the cone of positive currents of type $(k,k)$ (The set of positive currents is closed under multiplication by a positive constant). Let $\csheaf^0\dsheaf_{k}^{+}$ be the cone of positive currents that are representable by forms with continuous coefficients. If $T\in \dsheaf_{k+1}^{+}$ and $\phi\in\csheaf^0\dsheaf_{1}^{+}$, then $T_1=T\wedge\phi\in\dsheaf_{k+1}^{+}$ i.e. positiveness is closed under wedge product. In particular the forms $\omega_n$, $\omega^{k}_n$ and $\tau(L^k)$ are positive, as is $i\dd\varphi$ if $\varphi$ is a plurisubharmonic function, for example, if $T\in\dsheaf_{n-k}^{+}$ is a positive current of degree $n-k$, then
+    \begin{equation}
+        \sigma=\frac{1}{k!}(T\wedge\omega_n^{k})
+        \quad\text{and}\quad
+        \nu=\frac{1}{\pi^k}(T\wedge\left(\frac{i}{2}\dd\log\| z-\zeta\|\right)^{k}),
+    \end{equation}
+    are positive measures. The right-hand side of $\nu$ is the metric of the projective space at the point $\zeta$, normally denoted $\omega_{FS}$.
     then the following property holds: Let
     \[
         B_1=B_{r_1}(z)\quad B_2=B_{r_2}(z)\text{ where } 0<r_1<r_2.
@@ -1455,47 +1889,49 @@ Let $\dsheaf_{+}^{k}$ be the cone of positive currents of type $(k,k)$ (The set 
     \[
         0<\int_{B_2\setminus B_1}\nu= \frac{p!}{\pi^{p}}\left(\frac{\sigma(r_1)}{r^{2p}_2}-\frac{\sigma(r_2)}{r^{2p}_1}\right).
     \]
-    Where $\sigma$ and $\nu$ are as defined previously. Thus it turns out that for a positive current $\tau$ of degree $n-k$, the function $\sigma(r)r^{-2k}$ is an increasing function of $r$ and the limit
+    Where $\sigma$ and $\nu$ are as defined previously. Thus it turns out that for a positive current $T$ of degree $n-k$, the function $\sigma(r)r^{-2k}$ is an increasing function of $r$ and the limit
     \begin{equation}\label{lelong-num1}
         \nu(z,0)=\lim_{r\rightarrow 0}\frac{k!}{\pi^{k}}\sigma(r)r^{-2k},
     \end{equation}
-    exists and extends the measure $\nu$ from $B\setminus\{z\}$ to the point including $z$ with a positive point measure at $z$. The \(\nu(z,0)\) defined in the last point, is known as the \emph{Lelong number at the origin} for the current \(\tau\), later I will explain more about this number and its analytical and geometric properties.
+    exists and extends the measure $\nu$ from $B\setminus\{z\}$ to the point including $z$ with a positive point measure at $z$. The \(\nu(z,0)\) defined in the last point, is known as the \emph{Lelong number at the origin} for the current \(T\). Their geometric relevance and other properties wil be explored futher in the following sections. 
 
-\subsubsection{Integration Currents}
-On a complex analytic set \(A\subset U\subset\con\), we have the following theorem:
+\section{Integration Currents and extension theorems}
+\noindent On a complex analytic set \(A\subset U\subset\con\) with singular set $\sig=\sig(A)$ let $U'=U\setminus\sig$. The following theorem stablishes the first extension theorem for integration currents, which in escence stablishes that the singular part of analytic sets are negligible form the point of view of currents   
 
 \begin{theorem}
 The operator
 \[
-    \tau(\phi)=\int_A\phi
+    T(\phi)=\int_A\phi
 \]
 defined by a simple extension of $\om_c^{(k,k)}(U')$ to the space $\om_c^{(k,k)}(U)$, exists and is unique and has three properties:
 \begin{itemize}
-    \item[a)] It is the unique extension of $\tau_0(\phi)$ that has zero norm on $\sig(A)$ (simple extension).
-    \item[b)] It is closed.
-    \item[c)] It is positive definite.
+    \item[a)] Its the unique extension of $T_0(\phi)$ that has zero mass on $\sig(A)$ (simple extension).
+    \item[b)] Is closed.
+    \item[c)] Its positive.
 \end{itemize}
 \end{theorem}
 
-\noindent The proof is based on the "Stokes theorem for differential structures", see "Lelong P. - Intégration sur un ensemble analytique complexe", which basically says that if a closed current has a zero-order continuation in $U\setminus E$ where $E$ is a closed set, due to its extension from $U\setminus E$ to $U$, it is necessary and sufficient that there exists a family of $\csheaf^{1}(U)$ functions, say $\alpha_s(x)$ such that $\alpha_s(x)\geq0$, $\alpha_s(x)=1$ in a neighborhood $W_s$ of $E$ and whose support lies in a neighborhood $V_s$ of $E$, where $V_s\rightarrow E$ as $s\rightarrow 0$, also, more than that, we theed the following ``integration condition'' for the following limit
+\noindent The proof is based on Lelong's ``Stokes theorem for differential structures'', see \cite[Theorem 1]{Lelong2}. Lelong stablishes that if a closed current has a zero-order continuation in $U\setminus E$ where $E$ is a closed set. Due to its extension from $U\setminus E$ to $U$, it is necessary and sufficient that there exists a family of $\csheaf^{1}(U)$ functions, say $\{\alpha_s(x)\}_{s\in\Lambda}$ such that $\alpha_s(x)\geq0$, $\alpha_s(x)=1$ in a neighborhood $W_s$ of $E$. The support lies in a neighborhood $V_s$ of $E$, where $V_s\rightarrow E$ as $s\rightarrow 0$. More than that, there is the following ``integration condition'' for the following limit
 \[
-    \lim_{s\rightarrow 0}\tau\wedge d\alpha_s=0.
+    \lim_{s\rightarrow 0}T\wedge d\alpha_s=0.
 \]
-This condition is local and it is sufficient to construct such nuclei relative to compacts of $E$. In particular, if $E$ is the $\csheaf^1$ image of $\re^m$ of real dimension $m$, it is sufficient to prove
+This condition is local. Moreover, its sufficient to construct relative compact neighborhoods of $E$ that are zeroes of the $d\alpha_s$. In particular $E$ is the $\csheaf^1$ image of a real linear space $\re^m$. Its sufficient to prove
 \[
-    \lim_{r\rightarrow 0}\frac{\|\tau\|^{r}_K}{r}=0,
+    \lim_{r\rightarrow 0}\frac{\mathrm{M(T)}^{r}_K}{r}=0,
 \]
-for every compact $K$, where we measure the norm as usual, but in
+for every compact $K\subset U$, take 
 \[
  U_r=\{x\in K\,\,\vert\,d_H(x,E)<r\}
 \]
-The following result allows a simplification of the proof and its interesting by itself, a note before stating the proposition itself, the expression ``coordinate subspace'' of dimension $k$ refers to a subspace that given a given basis $\{e_1,\dots,e_n\}$ is written as linear combinations of $k$ elements of said basis, say \hbox{$L=\{\lambda_1e_{j_1}+\dots+\lambda_ke_{j_k}\}$}.
-\begin{theorem}
-Let $A$ be a pure $k$-dimensional analytic subset containing the origin and let $\mathcal{A}$ be the set of $L^{n-k}$ spaces that touch $A$ in such a way that the origin is not an isolated point of the intersection, then the following propositions hold for $\mathcal{A}$
-\begin{enumerate}
-\item $\mathcal{A}$ is identified with an analytic subset in the Grassmannian \(Gr(\con,n-k)\)
+and the result follows by taking currents suported on the $U_r$ and taking $r\to 0$. With this we obtain a current that vanishes at the boundary of $E$. Compare with \cite{Lelong1,Lelong2}.
 
-\item There exists an orthogonal coordinate system at the origin such that any $(n-k)$-dimensional coordinate subspaces at the origin does belong to $\mathcal{A}$
+The following allows a simplification of the proof and its interesting itself
+\begin{theorem}
+Let $A$ be a pure $k$-dimensional analytic subset containing the origin and let $\Lambda$ be the set of $L^{n-k}$ spaces that touch $A$ in such a way that the origin is not an isolated point of the intersection, then the following propositions hold for $\Lambda$
+\begin{enumerate}
+\item $\Lambda$ is identified with an analytic subset in the Grassmannian \(Gr(\con,n-k)\)
+
+\item There exists an orthogonal coordinate system at the origin such that any $(n-k)$-dimensional coordinate subspaces at the origin does belong to $\Lambda$
 
 \item There exists a polycylinder relative to such a coordinate system say
 \[
@@ -1504,61 +1940,57 @@ Let $A$ be a pure $k$-dimensional analytic subset containing the origin and let 
 such that the projections of $A\cap\Delta$ onto the $\co^{k}$ coordinate spaces are proper mappings.
 \end{enumerate}
 \end{theorem}
-Taking Bishop's results and Chow's theorem in mind, this statement makes evident the existence of a ball $B=\{\|z\|<r\}$ such that
+Taking Bishop's results and Chow's theorem in mind, this statement makes evident the existence of a ball $B_r=\{\|z\|<r\}$ such that
 \[
-        \sigma(r)\leq kr^{2k}
+        \sigma(r)\leq kr^{2k}\quad\text{where}\quad\sigma(r):=\int_{B_r}\sigma=\mathrm{M(\sigma|_{B_r})}
 \]
-which means that the analytic set \(\mathcal{A}\subset Gr(\con,n-k)\) is algebraic, since the growth order of the norm of the operator $\tau_0$ is polynomial as $r\to\infty$, moreover since the projections are propper, said coordinates are a set of regular cordinates for $A$ and the projections are a ramified covering map.
+which means that the analytic set \(\Lambda\subset Gr(\con,n-k)\) is algebraic, since the growth order of the norm of the operator $T_0$ is polynomial as $r\to\infty$, moreover since the projections are propper, said coordinates are a set of regular cordinates for $A$ and the projections are a ramified covering map. Also in terms of section \ref{sec:singularities} the structure of $\sig$ the set of all separatixes of a foliation, the analytic structure of $Q$ at $B=q(\sig)$ will be the quotient of a projective vaiety by this result.
 
-\subsubsection{Bounded Families of Analytic Sets}
-In order to show the relationship bewtween Bishop's results and integration currents, consider the assosiation of an analytic suset with its integration current
+\subsection{Bounded Families of Analytic Sets}
+\noindent In order to show the relationship bewtween Bishop's results and integration currents, consider the assosiation of an analytic suset with its integration current
 \[
-    A\mapsto \tau[A]\in\dsheaf^k_{+}=\{\tau\,|\,\text{ positive current}\},
+    A\mapsto T[A]\in\dsheaf^{+}_{(k,k)}=\{T\,|\,\text{ positive current}\},
 \]
-\noindent which associates to an analytic set $A$ of pure dimension $k$, a closed positive current $\tau[A]$, here, the I use the square braket notations to avoid confussion with the usual evaluation of a current. Therefore here its important to note that families of positive currents in a domain $U$ give rise to the same properties as families of positive measures. Here is the definition of the weak topology of currents
+\noindent which associates to an analytic set $A$ of pure dimension $k$, a closed positive current $T[A]$, here, the I use the square braket notations to avoid confussion with the usual evaluation of a current. Its important to note that families of positive currents in a domain $U$ give rise to the same properties as families of positive measures.
+Since currents are endowed with the \emph{weak} topology of a Frechet Space, convergence will be necesarily weak whi is well understood and has nice properties from the point of view of analysis. Here is the definition of the weak convergence of currents
 
 \begin{definition}
-A sequence of currents \(\{\tau_n\}_{n\in\nat}\), converges weakly \(\tau_n\rightarrow\tau\) if and only if \(\tau_n(\phi)\) converges for every \(\phi\in\om_c^{(k,k)}(U)\)
+A sequence of currents \(\{T_n\}_{n\in\nat}\), converges weakly \(T_n\rightarrow T\) if and only if \(T_n(\phi)\) converges for every \(\phi\in\om_c^{(k,k)}(U)\)
 \end{definition}
-Here is a list of some useful properties of \emph{weak convergence} of integration currents, these can be found in a geometric measure theory book see \cite{federer}
+Here is a list of some useful properties of \emph{weak convergence} of integration currents, these can be found in a geometric measure theory book see \cite{Federer} and some of them are common to weak convergence of operators in general:
 
 \begin{enumerate}
-  \item If $\{\tau_n\}_{n\in\nat}$ converges weakly, then $\tau=\lim\tau_n\in\dsheaf^k_{+}$. Moreover, the norms $\|\tau_n\|$ are \emph{bounded} on every compact set of $U$.
+  \item If $\{T_n\}_{n\in\nat}$ converges weakly, then $T=\lim T_n\in\dsheaf_{(k,k)}^{+}$. Moreover, the masses $\mathrm{M(T_n)}$ are \emph{bounded} on every compact set of $U$.
 
-  \item If \(\fsheaf\) is a family of currents such that the norms $\|\tau\|$ are bounded for every compact set, then we will the family \(\fsheaf\) is called \emph{normal}, this implies that every sequence $\{\tau_n\}\subset\fsheaf$ has a weakly convergent subsequence.
+  \item If \(\fsheaf\) is a family of currents such that the mass $\mathrm{M(T)}$ are bounded for every compact set, then we will the family \(\fsheaf\) is called \emph{normal}, this implies that every sequence $\{T_n\}\subset\fsheaf$ has a weakly convergent subsequence.
   \item Consider the products
         \[
-        \tau_n\wedge\omega(L^{n-k}_s)\quad\text{where }L^{n-k}_s\text{ is a regular system}.
+        T_n\wedge\tau(L^{n-k}_s)\quad\text{where }L^{n-k}_s\text{ is a regular system}.
         \]
         Let \(\fsheaf\) be a family of closed positive currents of dimension $k$ in $U$. Then for every compact $K\subset U$, the numbers \(\nu(\zeta,0)\), are bounded where
         \begin{equation}
-        \nu(\zeta,r)=k!\pi^{-k}\sigma(\zeta,r)r^{-2k},
+        \nu(\zeta,r)=\frac{k!\sigma(\zeta,r)}{\pi^{k}r^{2k}},
         \end{equation}
         Here $\sigma(\zeta,r)$ is the measure $\sigma$ previously defined on the ball $B_r(\zeta)=\{\|z-\zeta\|<r\}$ with $\zeta\in K$.
-  \item If $\tau_n\rightarrow\tau$ weakly, and $z_m\rightarrow z$, then we have
+  \item If $T_n\rightarrow T$ weakly, and $z_m\rightarrow z$, then we have
         \begin{equation}
-          \nu_{\tau}(z,0)\geq\limsup_{n\to\infty}\nu_{\tau_n}(z_n,0).
+          \nu_{T}(z,0)\geq\limsup_{n\to\infty}\nu_{T_n}(z_n,0).
         \end{equation}
   \item In particular, $\nu(z,0)$ is an upper semicontinuous function.
 \end{enumerate}
-  
+The numbers $\nu(z,\zeta)$ are also related to the \emph{Lelong numbers} as we shall see
 \begin{definition}
-A family $\{A_i\,|\,i\in I\}$ of analytic sets of pure dimension $k$ is locally bounded in $U$ if their integration currents $\{\tau_i=\tau[A_i]\}$ form a locally bounded family in $U$.
+A family $\{A_i\,|\,i\in I\}$ of analytic sets of pure dimension $k$ is locally bounded in $U$ if their integration currents $\{T_i=T[A_i]\}$ form a locally bounded family in $U$.
 \end{definition}
 
 This is clearly a \emph{generalization} of the \emph{uniform boundeddness} of the volumes forms that I exposed before, specially the case of Kähler Manifolds.
 
-\subsubsection{Properties of $\nu(z,0)$ for Analytic Sets}
-The so called \emph{Lenong numbers} are the analytical equivalent to intersection numbers. For a divisor $D=\{f=0\}$, it is straight foward to calculate that if
-\[
-    f=P_q+P_{q+1}+\dots\text{where } P_j\text{ are homogeneous polynomial of degree }j\geq q,
-\]
-\noindent in a neighborhood around the origin, then the following a calculation similar to \ref{lelong-num1}, the Lelong number \(\nu\) can be shown to be
+\section{Properties of Lelong numbers for Analytic Sets}
+\noindent Here we will discuss more about \emph{Lenong numbers}. Geometrically can be understood as the analytical equivalent to intersection numbers. For a divisor $D=\{f=0\}$, it is straight foward to calculate that if $f=P_q+P_{q+1}+\dots$ where $P_j$ are homogeneous polynomials of degree $j\geq q$ around the origin. Then the Lelong number of $f$  is
 \[
     \nu(0,0)=q.
 \]
-On the other hand, an elementary proof gives the following; if $z\in A$ is an ordinary point for an analytic subset $A$, then $\nu(z,0)=1$. Thus it is straightfoward to prove that $\nu(z,0)\geq1$ for all $x\in A$. Moreover Thie proved that in fact Lelong are integers, i.e.  $\nu(z,0)\in\zah$.
-
+This is due a calculation similar to \ref{lelong-num1}. On the other hand, an elementary proof gives the following; if $z\in A$ is an ordinary point for an analytic subset $A$, then $\nu(z,0)=1$. Thus it is straightfoward to prove that $\nu(z,0)\geq1$ for all $x\in A$. Moreover Thie proved that in fact Lelong are integers, i.e.  $\nu(z,0)\in\zah$ see \cite{Thie}.
 \begin{prop}[Thie]\label{thie}
 Let $A$ be a purely $k$-dimensional analytic set and let $z\in A$, then the Lelong number of its integration current can be calculated as
 \[
@@ -1567,36 +1999,38 @@ Let $A$ be a purely $k$-dimensional analytic set and let $z\in A$, then the Lelo
 \noindent where $s\in\{1,\dots,r\}$ is the index relative to the decomposition of the tangent cone at $z$ into irreducible components, say $T_1, \dots T_r$, where $m_s'$ is the degree of $T_s$ and $m_s$ is the degree of the volume form of $A$ over $T_s$ in a neighborhood of the origin.
 \end{prop}
 
-Now, having stablished the properties of Lelong Number's for analytic sets, its pertiant to define the Lelong subelevel set, as they will be used for singular foliations later. Let $X$ be an analytic complex (ringed) space, $c\in\re$ and $\tau$ a current on $X$, the \emph{Lelong sublevel set} of level $c$ of $\tau$ as
+Now, having stablished the properties of Lelong Number's for analytic sets, its pertiant to define the Lelong subelevel set, as they will be used for singular foliations later.
+\begin{definition}
+Let $X$ be an analytic complex (ringed) space, $c\in\re$ and $T$ a current on $X$, the \emph{Lelong sublevel set} of level $c$ of $T$ as
 \begin{equation}
-  E_c(\tau):=\{x\in X\,|\,\nu(x;\tau)\geq c\}
+  E_c(T):=\{x\in X\,|\,\nu(x;T)\geq c\}
 \end{equation}
+\end{definition}
 
-\subsubsection{Some consequences}
-If $\sigma(z,r)$ is the $k$-dimensional volume of $A$ in the ball $B_r(z)=\{\|z-x\|\leq r\}$ and $l(x,r)$ is the $(2k-1)$-dimensional volume of $A\cap\partial B_r(z)$, and if $\tau_{2k}$ and $\omega_{2k-1}$ are the volume forms of the open ball and its boundary respectively, then
+Lastly, Lelong numbers help us to distinguish the type of currents that come from integrating a complex analytic subset a leat for dimension one analytic subsets; if $\sigma(z,r)$ is the $k$-dimensional volume of $A$ in the ball $B_r(z)=\{\|z-x\|\leq r\}$ and $l(x,r)$ is the $(2k-1)$-dimensional volume of $A\cap\partial B_r(z)$, and if $T_{2k}$ and $\omega_{2k-1}$ are the volume forms of the open ball and its boundary respectively, then the following inequalities hold
 \begin{align*}
-\sigma(z,r)\geq\nu(z,0)\tau_{2k}r^{2k}\geq\tau_{2k}r^{2k}\\
-l(z,r)\geq\nu(z,0)\omega_{2k-1}r^{2k-1}\geq\omega_{2k-1}r^{2k-1}
+\sigma(z,r)&\geq\nu(z,0)T_{2k}r^{2k}\geq T_{2k}r^{2k}\\
+l(z,r)&\geq\nu(z,0)\omega_{2k-1}r^{2k-1}\geq\omega_{2k-1}r^{2k-1}
 \end{align*}
-\noindent In particular if $A$ is of dimension one, $l(z,r)\geq2\pi r$.
-Thus, the class of positive currents that are currents arising from a complex analytic set $\tau=\tau[A]$, are distinguished by the following properties
+\noindent In particular if $A$ is of dimension one, $l(z,r)\geq2\pi r$. Thus, the class of positive currents that are currents arising from a complex analytic set $T=T[A]$, are distinguished by the following properties
 \begin{enumerate}
-\item $\tau\in\dsheaf^k_{+}$ 
-\item $\tau$ is a closed operator
-\item The number $\nu(z,0)$ in the suppot of $\tau$, $z\in \mathrm{supp}(\tau)$ has a lower bound $c\in\mathbb{R}^{+}$.
-\item The number $\nu(z,0)$ with $z\in \mathrm{supp}(\tau)$ is an integer.
+\item $T\in\dsheaf_{(k,k)}^{+}$ 
+\item $T$ is a closed operator
+\item The number $\nu(z,0)$ in the suppot of $T$, $z\in \mathrm{supp}(T)$ has a lower bound $c\in\mathbb{R}^{+}$.
+\item The number $\nu(z,0)$ with $z\in \mathrm{supp}(T)$ is an integer.
 \end{enumerate}
 
+\subsection{Bishop convergence theorem for positive currents}
 Naturally the question arises: Are there positive currents that have the first three properties but do not come from analytic sets? The set of such currents will be denoted as $\Lambda$.
 
 \begin{prop}
-  If $\{\tau_n\}\subset\Lambda$ is a weakly convergent sequence of currents $\tau_n\rightarrow\tau$, then $\tau\in\Lambda$ (currents from non analytic sets are closed) and for the Hausdorff metric, there is the convergece of the compact sets
+  If $\{T_n\}\subset\Lambda$ is a weakly convergent sequence of currents $T_n\rightarrow T$, then $T\in\Lambda$ (currents from non analytic sets are closed) and for the Hausdorff metric, there is the convergece of the compact sets
   \[
-    \lim_{n\to\infty} \mathrm{supp}(\tau_n)=\mathrm{supp}(\tau)
+    \lim_{n\to\infty} \mathrm{supp}(T_n)=\mathrm{supp}(T)
 \]
 \end{prop}
 
-For $\tau\in\Lambda$, the $(2k+1)$-dimensional Hausdorff measure of $\mathrm{supp}(\tau)$ is zero, i.e. the Hausdorff dimension of $\mathrm{supp}(\tau)$ is less than $2k+1$. It turns out that the set of $L^{n-k}$ spaces that intersect $\mathrm{supp}(\tau)$ at a point and such that their intersection contains a continuum, is of first category, i.e. it is a countable union of nowhere dense sets. Now in the context of Bishop's sequence theorem (theorem \ref{bishop sequence}), a basic rephrase of the stament in this context would be the following: If $\{A_n\}_{n\in\nat}$ is a sequence of pure dimension $k$ analytic sets in a domain $U\subset\con$ such that $\{\tau[A_n]\}$ form a bounded family of currents on every compact subset of \(U\), such that $A_n\rightarrow A$ is Hausdorff convergent, then $A$ is an analytic set.
+For $T\in\Lambda$, the $(2k+1)$-dimensional Hausdorff measure of $\mathrm{supp}(T)$ is zero, i.e. the Hausdorff dimension of $\mathrm{supp}(T)$ is less than $2k+1$. It turns out that the set of $L^{n-k}$ spaces that intersect $\mathrm{supp}(T)$ at a point and such that their intersection contains a continuum, is of first category, i.e. it is a countable union of nowhere dense sets. Now in the context of Bishop's sequence theorem (theorem \ref{bishop-sequence}), a basic rephrase of the stament in this context would be the following: If $\{A_n\}_{n\in\nat}$ is a sequence of pure dimension $k$ analytic sets in a domain $U\subset\con$ such that $\{T[A_n]\}$ form a bounded family of currents on every compact subset of \(U\), such that $A_n\rightarrow A$ is Hausdorff convergent, then $A$ is an analytic set.
 
 Futhermore, it should be noted that there exists a coordinates system for $U$ such that the plane \hbox{$\{z_1=0,\dots,z_k=0\}\cap A$} is a disconnected set, which in terms of Bishop's proper mapping theorem (theorem \ref{bishop mapping}), and the previously mentioned sequence \(\{A_n\}\), means that, a point of $A$ has a ``hollow tubular neighborhood'' (more like just a hollow tube), of type $S\times T$ such that $(S\times T)\cap A=\emptyset$, this implies that $(S\times T)\cap A_n=\emptyset$ for all $n$ after a fixed $N\in\nat$. It follows that almost all sections of the $A_n$ by $S\times\{x\in T\}$ are of dimension zero (discrete points), this implies that the projection maps $p_n:A_n\rightarrow S$ are proper and have a degree $\lambda_n=|p_n^{-1}(\{x\})|$ which is bounded since the volumes are uniformly bounded. Therefore if $z_0\in(S\times T)\setminus A$, then one can define the following family of funcions $f_n(z)=p_n(g(z)-g(z_{i,n}))$ where the points $\{z_{i,n}\}$ are defined as
 \[
@@ -1608,14 +2042,14 @@ and where $g(z)$ is a holomorphic function on $S\times T$ with $g(z_0)\neq0$. Th
 Locally bounded families $F$ of complex analytic sets are normal.
 \end{theorem}
 
-Indeed, every sequence $\{A_n\}\subset F$ has a subsequence $\{A_m\}$ such that $\tau_m=\tau(A_m)$ converges. Let $\tau=\lim \tau_m$, then
+Indeed, every sequence $\{A_n\}\subset F$ has a subsequence $\{A_m\}$ such that $T_m=T(A_m)$ converges. Let $T=\lim T_m$, then
 \[
-    A_n=\mathrm{supp}(\tau[A_m])\rightarrow\mathrm{supp}(\tau)=A
+    A_n=\mathrm{supp}(T[A_m])\rightarrow\mathrm{supp}(T)=A
 \]
 and as we know $A$ is an analytic set.
 
 As showed previously these theorems are some of the consequences of the  
-\begin{theorem}[Stoll's Theorem] If $B$ is an analytic set of $D$ and $A$ is a pure dimension $k$ analytic set in $D\setminus B$ and moreover $\|\tau(A)\|_{D\setminus B}\leq\infty$ then $\overline{A}$ is an analytic set in $D$.
+\begin{theorem}[Stoll's Theorem] If $B$ is an analytic set of $D$ and $A$ is a pure dimension $k$ analytic set in $D\setminus B$ and moreover $\|T(A)\|_{D\setminus B}\leq\infty$ then $\overline{A}$ is an analytic set in $D$.
 \end{theorem}
 After Bishop and Lelong the problem of extending a current or analytic set was generalized by the subsecuent work of Skoda, El Mir and Sibony, where they proved analogues of the previous results for closed pluripolar sets, which are the analogues of analyctic sets in the plurisubharmonic setting, this will be the setting for the generalization of the previous results to singular Kählerlian varieties. 
 \subsection{The plurisunharmonic setting}
@@ -1816,58 +2250,51 @@ Note that point $v$ implies that any weak limit $\Theta$ of $\omega^p_{\epsilon}
   \[
     \mathds{1}_{Y_{reg}}\Theta=\lambda\,\tau[Y']
   \]
-  \end{proof}
+\end{proof}
 \thebibliography{100}
-\bibitem{Beuville} Beauville, A. {\it Complex manifolds with split tangent bundle}, Complex analysis and algebraic geometry, de Gruyer, Berlin, 61-70 (2000).
+\bibitem{A-V} Alexander J.C., Verjovsky A., (1988) \textit{First Integrals for Singular Holomorphic Foliations With Leaves of Bounded Volume} Holomorphic Dynamics. Lecture Notes in Mathematics, vol 1345. Springer, Berlin, Heidelberg, pp. 1–10.
+
+\bibitem{Barlet} D.~Barlet, Espace analytique r\'eduit des cycles analytiques complexes compacts d'un espace analytique complexe de dimension finie, in \emph{Fonctions de plusieurs variables complexes, II}, Lecture Notes in Mathematics \textbf{482}, Springer, Berlin, 1975, pp.~1--158. \href{https://doi.org/10.1007/BFb0080243}{doi:10.1007/BFb0080243}.
+
+\bibitem{Beauville} Beauville, A. {\it Complex manifolds with split tangent bundle}, Complex analysis and algebraic geometry, de Gruyer, Berlin, 61-70 (2000).
 
 \bibitem{Bondal} Bondal, A. I,., {\it Non-commutative deformations and Poisson brackets on projetive spaces},  Max-Planck-Institut f\"ur Matematik, Germany, 93–67 (1993).
 
 \bibitem{Bishop} Bishop, E.: {\it Conditions for the Analyticity of certain sets,} Michigan Math. J.11 No. 4,
-289--304 (1964).\doi{https://doi.org/10.1307/mmj/1028999180}
+289--304 (1964).\doi{10.1307/mmj/1028999180}
 
 \bibitem{Cartan} Cartan, H.: {\it Quotient d'un espace analytique par un groupe d'automorphismes,} A symposium in honor of S. Lefschetz, Algebraic geometry and topology. pp. 90--102. Princeton University Press, Princeton, N. J. 1957.
 
+\bibitem{Cartan2} Cartan, H.: {\it Quotients of complex analytic spaces}, in Contributions to Function Theory, International
+Colloquium on Function Theory, Bombay, 1960, Tata Institute of Fundamental Research, Bombay, 1960,
+pp. 1–-15.
+
+\bibitem{Chevalley} C.~Chevalley, Invariants of finite groups generated by reflections, \emph{Amer.~J.~Math.} \textbf{77} (1955), no.~4, 778--782.
+
+
 \bibitem{Chirka} Chirka, E.M.: {\bf Complex Analytic Sets,} Kluwer Academic, Dordrecht, The Netherlands
 (1989).
-\doi{https://doi.org/10.1007/978-94-009-2366-9}
+\doi{10.1007/978-94-009-2366-9}
 
 \bibitem{Chow} Chow, W-L., {\it On Compact Complex Analytic Varieties}, American Journal of Mathematics, Vol. 71, No. 4, pp. 893-914 (1949).
 
 \bibitem{Demailly-Paum} Demailly, J. P. Paum, M.:{\it Numerical Characterization of the Kähler Cone of a Compact Kähler Manifolds} (2016).
 
+\bibitem{Demailly} Demailly, J. P.:{\it Transcendental Methods in Algebraic Geometry: $L^2$ Vanishing Theorems for Positive Line Bundles and adjuction Theory}, CIME Session Lectures, Université de Grenoble I, Institut Fourier (1995).
+
+\bibitem{Dem} Demailly, J. P.:{\bf Complex Analytic and Differential Geometry} Notes for Université de Grenoble I, Institut Fourier, France (2012).
+
 \bibitem{EMS} Edwards, R.  Millett, K. C., Sullivan, D.:{\it Foliations With All Leaves Compact,} Pergamon Press,
 Topology 16, 13--32 (1977)
-
-
-
-
-
-
-
-
-
 
 \bibitem{D-SS} Donaldson, S., Sun, S. (2014) {\it Gromov-Hausdorff Limits of K\"ahler Manifolds and Algebraic Geometry I}, Acta Math 213, Springer-Verlag, 63-106 (2014).
 
 \bibitem{DPPT}Druel S., Pereira J V., Pym B., Touzet F. {\it A global Weinstein splitting theorem for 
 holomorphic Poisson manifolds}, (2022).
 
+\bibitem{Holmann} H.~Holmann, Holomorphe Bl\"atterungen komplexer R\"aume, \emph{Comment.~Math.~Helv.} \textbf{47} (1972), 185--204. \href{https://doi.org/10.1007/BF02566797}{doi:10.1007/BF02566797}.
 
-\bibitem{Gua-Pym} Gualtieri, M., Pym, B. (2012) \textit{Poisson modules and degeneracy loci},
-Proceedings of the London Mathematical Society 107(3), pp. 627-654.
-
-\bibitem{R-S} Remmert R., Stein, K. (1953) \textit{Über die wesentlichen
-Singulariäten analyscher Mengen}. Math. Annalen, Bd. 126, S. 263--306.
-
-\bibitem{GAGA} Serre, J.-P. (1956) \textit{G\'eom\'etrie alg\'ebrique et
-g\'eom\'etrie analytique}, Annales de Institut Fourier, Vol. 6, pp. 1-42. 
-
-
-
-
-
-
-
+\bibitem{King} King, J. R. (1971) \textit{The Currents Defined by Analytic Varieties}, Acta mathematica 127, pp. 185-220. 
 
 \bibitem{Epstein1} Epstein, D. B. A., {\it Foliations with all leaves compact, Annales de Institute Fourier},
 tome 26 no. 1, pp. 265-282 (1976).
@@ -1879,13 +2306,13 @@ tome 26 no. 1, pp. 265-282 (1976).
 \bibitem{E-V} Epstein, D. B. A., Voght, E., {\it A Counterexample to the Periodic Orbit Conjecture}, 
 Annals of Mathematics, Vol. 108, pp. 539-552 (1978). 
 
-\bibitem{federer} Federer, H.(1996) {\bf Geometric Measure Theory}, Springer-Verlag Heilderberg, Germany.
+\bibitem{Federer} Federer, H.(1996) {\bf Geometric Measure Theory}, Springer-Verlag Heilderberg, Germany.
 
 \bibitem{Grauert1} Grauert, H.: {\it Ein Theorem der analytischen Garbentheorie und die Modulräume komplexer Strukturen,} Publ. Inst. Hautes Études Sci. No 5, 233--292 (1960).
 
-\bibitem{Grauert2} Grauert, H.: {\it Über Modifikationen und exzeptionelle analytische Mengen,} Math. Ann. 146, 331–368 (1962). \doi{https://doi.org/10.1007/BF01441136}
+\bibitem{Grauert2} Grauert, H.: {\it Über Modifikationen und exzeptionelle analytische Mengen,} Math. Ann. 146, 331–368 (1962). \doi{10.1007/BF01441136}
 
-\bibitem{Gunning-Rossi} Robert C.(1965) {\bf Analytic Functions of Several Complex Variables}, Prentice-Hall, Inc, Englewood Cliffs, N.J. \doi{https://doi.org/10.1090/chel/368}
+\bibitem{Gunning-Rossi} Robert C.(1965) {\bf Analytic Functions of Several Complex Variables}, Prentice-Hall, Inc, Englewood Cliffs, N.J. \doi{10.1090/chel/368}
 
 \bibitem{Haefliger} Haefliger, A.: {\it Structures feuilletées et cohomologie à valeur dans un faisceau de groupoïdes,}.
 Commentarii Mathematici Helvetici, Vol 32, 248--329 (1958).
@@ -1893,25 +2320,47 @@ Commentarii Mathematici Helvetici, Vol 32, 248--329 (1958).
 \bibitem{Harvey} Harvey, R., Lawson, H. B.: {\it Calibrated geometries,}.
 Acta Math, Vol 148, 47-157, (1982).
 
-\bibitem{Lelong} Lelong, P.:{ \it Propiétés métriques des ensembles analytiques complexes,} Les rencontres physiciens-mathématiciens de Strasbourg - RCP25, tome 8. 1--13 (1969).
+\bibitem{Lelong1} Lelong, P.:{\it Propiétés métriques des ensembles analytiques complexes,} Les rencontres physiciens-mathématiciens de Strasbourg - RCP25, tome 8. 1--13 (1969).
+
+\bibitem{Lelong2} Lelong, P.: {\it Integration sur un ensemble analytique complexe,} Bulletin de la Société Mathématique de France, Tome 85, 239--262. \href{https://numdam.org/item/10.24033/bsmf.1488.pdf}{doi: 10.24033/bsmf.1488.}.
+
+\bibitem{MalgrangeI} B.~Malgrange, Frobenius avec singularit\'es. I. Codimension un, \emph{Publ.~Math.~IH\'ES} \textbf{46} (1976), 163--173. \href{https://doi.org/10.1007/BF02684321}{doi:10.1007/BF02684321}.
+
+\bibitem{MalgrangeII} B.~Malgrange, Frobenius avec singularit\'es. 2. Le cas g\'en\'eral, \emph{Invent.~Math.} \textbf{39} (1977), 67--89. \href{https://doi.org/10.1007/BF01695953}{doi:10.1007/BF01695953}.
+
+\bibitem{Mathieu} D.~Mathieu, Universal reparametrization of a family of cycles: a new approach to meromorphic equivalence relations, \emph{Ann.~Inst.~Fourier (Grenoble)} \textbf{50} (2000), no.~4, 1155--1189. \href{https://www.numdam.org/article/AIF_2000__50_4_1155_0.pdf}{Full text}.
+
+\bibitem{MM} J.-F.~Mattei and R.~Moussu, Holonomie et int\'egrales premi\`eres, \emph{Ann.~Sci.~\'Ecole Norm.~Sup.} (4) \textbf{13} (1980), 469--523. \href{https://doi.org/10.24033/asens.1393}{doi:10.24033/asens.1393}.
+
+\bibitem{Ramis} J.-P.~Ramis, Frobenius avec singularit\'es (d'apr\`es B.~Malgrange, J.-F.~Mattei et R.~Moussu), \emph{S\'eminaire Bourbaki}, 1977/78, expos\'e~523, Lecture Notes in Mathematics \textbf{710}, Springer, Berlin, 1979, pp.~290--299. \href{https://www.numdam.org/item/SB_1977-1978__20__290_0/}{Full text}.
 
 \bibitem{Moishezon} Moishezon, B.G.: {\it Singular Kählerian Spaces,} Manifolds-Tokyo (A. Hattori, ed.), University of Tokyo Press,Tokyo 343--351 (1975).
 
 \bibitem{Pereira} Pereira, J.V.: {\it Global Stability for Holomorphic Foliations in
 Kähler Manifolds,} Qualitative Theory of Dynamical Systems 2, 381--384 (2001)
 
-\bibitem{rudin} Rudin, W.: {\bf Function Theory in the Unit Ball Of $\co^n$,} Springer, Berlin Heidelberg (1980).
-\doi{https://doi.org/10.1007/978-3-540-68276-9}
+\bibitem{Reiffen} Reiffen, H.--J.: {\it Leafspaces and integrability,} Holomorphic Dynamics,Lecture Notes in Mathematics 1345, Springer, Berlin  ,pp. 271--293 (1988). \doi{10.1007/BFb0081407}.
 
-\bibitem{sibony} Sibony, N.: {\it Quelques Problemes de prologment de courants en analyse complexe.} Duke Mathematical Journal Vol. 52, No.1 (1985).
+\bibitem{R-S} Remmert R., Stein, K. (1953) \textit{Über die wesentlichen Singulariäten analyscher Mengen}. Math. Annalen, Bd. 126, S. 263--306.
+
+\bibitem{rudin} Rudin, W.: {\bf Function Theory in the Unit Ball Of $\co^n$,} Springer, Berlin Heidelberg (1980).
+\doi{10.1007/978-3-540-68276-9}.
+
+\bibitem{Sibony} Sibony, N.: {\it Quelques Problemes de prologment de courants en analyse complexe.} Duke Mathematical Journal Vol. 52, No.1 (1985).
+
+\bibitem{GAGA} Serre, J.-P. (1956) \textit{G\'eom\'etrie alg\'ebrique et g\'eom\'etrie analytique}, Annales de Institut Fourier, Vol. 6, pp. 1-42. 
 
 \bibitem{Simon} Simon, L, {\bf Lectures on geometric measure theory,} Proceedings of the Centre for Mathematical Analysis, Australian National University, 3. Australian National University, Centre for Mathematical Analysis, Canberra, 1983.
+ 
+\bibitem{ST} G.~C.~Shephard and J.~A.~Todd, Finite unitary reflection groups, \emph{Canad. J. Math.} \textbf{6} (1954), 274--304.
 
 \bibitem{Stolzenberg} Stolzenberg, G.: {\bf Volumes, Limits and Extensions of Analytic Varieties,} Lecture Notes in
 Mathematics, Springer-Verlag, Berlin (1966).
-\doi{https://doi.org/10.1007/BFb009773}
+\doi{10.1007/BFb009773}
 
-\bibitem{Thurston} Thurston, W.P.: {\it A Generalization of Reeb Stability Theorem,} Pergamon Press, Topology 13, 347--352 (1974).
+\bibitem{Thurston} Thurston, W.P.: {\it A Generalization of Reeb Stability Theorem}, Pergamon Press, Topology 13, 347--352 (1974).
+
+\bibitem{Thie} Thie, P.R.: {\it The Lelong number of a point of a complex analytic set}, Mathematische Annalen 172, 269--312. \doi{10.1007/BF01351593} (1967).
 
 \bibitem{Varouchas} Varouchas, J.: {\it Stabilié de la classe des variétés Kählériennes par certains morphismes propes} Inventiones mathematicae, Springer-Verlag, 117--127 (1984).
 
